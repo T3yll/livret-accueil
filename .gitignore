@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# cache du géocodage des imports d'adresses
+data/places/.geocode-cache.json

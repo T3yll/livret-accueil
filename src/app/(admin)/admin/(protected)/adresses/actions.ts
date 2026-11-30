@@ -74,6 +74,8 @@ const placeSchema = z.object({
   practical_note_fr: optionalText,
   practical_note_en: optionalText,
   photo_credit: optionalText,
+  source: optionalText,
+  internal_notes: optionalText,
   opening_mode: z.enum(["schedule", "always", "appointment", "unknown"]),
   hours_verified_at: optionalText.pipe(z.iso.date("Date invalide.").nullable()),
 });

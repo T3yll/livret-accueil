@@ -359,6 +359,8 @@ export type Database = {
           postal_code: string | null
           practical_note_en: string | null
           practical_note_fr: string | null
+          source: string | null
+          internal_notes: string | null
           trail_url: string | null
           updated_at: string
           website: string | null
@@ -395,6 +397,8 @@ export type Database = {
           postal_code?: string | null
           practical_note_en?: string | null
           practical_note_fr?: string | null
+          source?: string | null
+          internal_notes?: string | null
           trail_url?: string | null
           updated_at?: string
           website?: string | null
@@ -431,6 +435,8 @@ export type Database = {
           postal_code?: string | null
           practical_note_en?: string | null
           practical_note_fr?: string | null
+          source?: string | null
+          internal_notes?: string | null
           trail_url?: string | null
           updated_at?: string
           website?: string | null

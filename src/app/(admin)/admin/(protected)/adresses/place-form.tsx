@@ -279,6 +279,13 @@ function PlaceFields({
           <p className="text-sm text-muted">La photo s&apos;ajoute après la création de l&apos;adresse.</p>
         )}
       </fieldset>
+
+      <fieldset className="flex flex-col gap-4">
+        <legend className="mb-2 font-heading text-2xl">Pour moi seulement</legend>
+        <p className="text-sm text-muted">Jamais affiché au voyageur.</p>
+        <Field label="Source" name="source" defaultValue={v("source")} hint="D'où vient l'information. Ex. : tourisme-occitanie.com" />
+        <TextArea label="Notes internes" name="internal_notes" rows={3} defaultValue={v("internal_notes")} />
+      </fieldset>
     </>
   );
 }
