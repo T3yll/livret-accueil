@@ -245,9 +245,33 @@ précédente (ordre imposé par Supabase), pas à la date réelle.
     Le marché (place de la Halle) est bien placé.
 - **À vérifier par Rémi** : Taxi AB Plus (introuvable en ligne), Crêperie chez B.B. (peut-être fermée).
 
+### Étape 2 — Logement de l'Hostellerie du Causse ✅ (30 nov.)
+
+- **Type d'hébergement** (migration `20261201000600`) : `properties.kind` = `rental` (défaut) ou `hotel`, exposé par
+  `get_guide`. Pour un hôtel, le livret dit « L'hôtel », « La réception », « Clé de la chambre », « L'hôtel n'a pas de
+  Wi-Fi », « Votre hôtel / Voir l'hôtel » sur la carte, et la carte QR « Bienvenue » et « La réception ».
+  Variantes suffixées `Hotel` dans `messages/*.json`, choisies par `kindKey()` (`src/lib/property-kind.ts`, testé).
+  Admin : choix « Type d'hébergement » sur la fiche du logement.
+- **Champs hôtel**, sans migration (données JSON des sections) : « Réception : horaires » dans la section Arrivée,
+  « Petit-déjeuner » dans la section L'hôtel. Vides, ils ne s'affichent pas ; affichage vérifié avec des valeurs
+  de test, retirées ensuite.
+- **Script `scripts/create-property.ts`** (`npm run create:property -- data/properties/<prospect>.json [--dry-run]`) :
+  hébergeur, logement, sections, modules, adresses (lignes des CSV de secteur + adresses en plus) triées par
+  distance, coups de cœur. Le slug est écrit dans le JSON à la création ; une relance met à jour le même logement
+  sans toucher aux coups de cœur et commentaires réglés dans l'admin (sauf ceux listés dans le fichier).
+- **Hostellerie du Causse créée et publiée** : `/fr/g/kpexqh3m-hostellerie-du-causse` (fichier
+  `data/properties/hostellerie-du-causse.json`). Informations publiques seulement : message d'accueil, section
+  L'hôtel (31 chambres dont 1 PMR, parc, restaurant, piscine), contact de la réception. Arrivée, Wi-Fi, Départ :
+  vides, donc masqués. 55 adresses rattachées (Gramat + marché aux truffes), 7 coups de cœur proposés par Claude,
+  **à valider par Rémi** : Gouffre de Padirac, Moulin du Saut, Ferme Lacoste, Ô Comptoir des Saveurs, Marché de
+  Gramat, Remparts de Rocamadour, Grottes de Lacave. **Pas de photo de couverture** pour l'instant.
+- Vérifié sur 375 px en FR et EN : accueil, section L'hôtel, contacts (« La réception »), carte (« Votre hôtel »),
+  le gîte de démo garde « Votre hôte ».
+- **Next.js** : la construction signale une faille modérée (cache `use cache`, non utilisé ici), corrigée en 16.4.6.
+
 ## Prochaine étape
 
-0. **Démo Gramat** : étape 2 (logement de l'Hostellerie du Causse), puis carte QR, puis vérifications.
+0. **Démo Gramat** : étape 3 (carte QR de l'hôtel), puis vérifications. Photo de couverture et coups de cœur à valider.
 
 1. Domaine définitif dans Vercel (`conciergerie-des-deux-vallees.fr` ou sous-domaine), DNS, puis
    `NEXT_PUBLIC_SITE_URL` mis à jour et redéploiement **avant d'imprimer les cartes QR**.

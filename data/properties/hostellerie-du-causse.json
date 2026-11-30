@@ -1,0 +1,74 @@
+{
+  "$comment": "Logement de démo pour le rendez-vous du 3 décembre 2026. Informations publiques seulement (site hostellerieducausse.com). Le slug est écrit par scripts/create-property.ts à la première création : ne pas le changer.",
+  "slug": "kpexqh3m-hostellerie-du-causse",
+  "host": {
+    "name": "Hostellerie du Causse",
+    "phone": "05 65 10 60 60",
+    "email": "contact@hostellerieducausse.com",
+    "notes": "Prospect : rendez-vous le jeudi 3 décembre 2026 à 15 h. Questionnaire rempli."
+  },
+  "property": {
+    "name": "Hostellerie du Causse",
+    "kind": "hotel",
+    "address": "Route de Cahors",
+    "postal_code": "46500",
+    "city": "Gramat",
+    "lat": 44.7693986,
+    "lng": 1.7117133,
+    "contact_phone": "05 65 10 60 60",
+    "contact_email": "contact@hostellerieducausse.com",
+    "welcome_fr": "Bienvenue à l'Hostellerie du Causse ! L'hôtel vous accueille en bordure de Gramat, dans un parc d'un hectare, au calme et loin des grands axes.\n\nCe livret rassemble les informations utiles pour votre séjour et une sélection de bonnes adresses autour de Gramat, de Rocamadour à Padirac. Pour toute question, la réception est à votre disposition.",
+    "welcome_en": "Welcome to the Hostellerie du Causse! The hotel stands on the edge of Gramat, in a one-hectare park, quiet and away from the main roads.\n\nThis guide gathers useful information for your stay and a selection of good places around Gramat, from Rocamadour to Padirac. If you have any questions, reception is here to help.",
+    "status": "published"
+  },
+  "sections": {
+    "house": {
+      "body_fr": "Hôtel 3 étoiles de 31 chambres, dont une adaptée aux personnes à mobilité réduite.\n\n- Un parc d'un hectare, au calme, en bordure du village\n- Un restaurant sur place\n- Une piscine ouverte de mi-mai à mi-septembre, selon la météo",
+      "body_en": "A 3-star hotel with 31 rooms, including one adapted for guests with reduced mobility.\n\n- A one-hectare park, quiet, on the edge of the village\n- A restaurant on site\n- A swimming pool open from mid-May to mid-September, weather permitting"
+    }
+  },
+  "modules": [
+    "places"
+  ],
+  "places": {
+    "csv": [
+      "data/places/gramat.csv"
+    ],
+    "extra": [
+      {
+        "name": "Marché aux truffes de Gramat",
+        "city": "Gramat"
+      }
+    ]
+  },
+  "favorites": [
+    {
+      "name": "Gouffre de Padirac",
+      "city": "Padirac"
+    },
+    {
+      "name": "Moulin du Saut",
+      "city": "Gramat"
+    },
+    {
+      "name": "Ferme Lacoste",
+      "city": "Rocamadour"
+    },
+    {
+      "name": "O Comptoir des Saveurs",
+      "city": "Gramat"
+    },
+    {
+      "name": "Marché de Gramat",
+      "city": "Gramat"
+    },
+    {
+      "name": "Remparts du château de Rocamadour",
+      "city": "Rocamadour"
+    },
+    {
+      "name": "Grottes de Lacave",
+      "city": "Lacave"
+    }
+  ]
+}
