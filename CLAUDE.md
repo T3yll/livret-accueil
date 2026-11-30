@@ -65,6 +65,7 @@ que FR/EN. La structure doit cependant prévoir l'activation de modules par loge
 - `docs/DIRECTION_ARTISTIQUE.md` : palette, typographie, composants, écrans (version corrigée)
 - `docs/CONTEXTE.md` : contexte métier, terrain, concurrence, décisions déjà prises
 - `docs/BRIEF_V2.md` : **périmètre en cours** (V2, démo début décembre 2026)
+- `docs/BRIEF_DEMO_GRAMAT.md` : **urgent** — démo client Hostellerie du Causse (Gramat), jeudi 3 décembre
 - `docs/IDEES_ET_VISION.md` : idées en réserve et vision long terme — **ne pas développer sans décision**
 - `docs/AVANCEMENT.md` : état du projet, à tenir à jour
 
