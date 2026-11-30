@@ -26,6 +26,7 @@ export type Guide = {
     welcome_video_path_en: string | null;
     welcome_transcript_fr: string | null;
     welcome_transcript_en: string | null;
+    kind: Enums<"property_kind">;
     status: Enums<"property_status">;
     updated_at: string;
   };

@@ -42,6 +42,15 @@ export function PropertyForm({ property, hosts, defaultHostId }: Props) {
             </option>
           ))}
         </Select>
+        <Select
+          label="Type d'hébergement"
+          name="kind"
+          defaultValue={initialValue(state, "kind", property?.kind ?? "rental")}
+          hint="« Hôtel » adapte le livret : « L'hôtel », « La réception », « Clé de la chambre »…"
+        >
+          <option value="rental">Gîte, location, chambres d&apos;hôtes</option>
+          <option value="hotel">Hôtel</option>
+        </Select>
         <Field label="Nom du logement" name="name" defaultValue={initialValue(state, "name", property?.name)} error={e.name} required />
         <div className="grid gap-4 sm:grid-cols-2">
           <Field label="Téléphone de contact" name="contact_phone" type="tel" defaultValue={initialValue(state, "contact_phone", property?.contact_phone)} />

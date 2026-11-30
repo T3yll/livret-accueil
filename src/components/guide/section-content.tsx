@@ -20,6 +20,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { getTranslations } from "next-intl/server";
+import { kindKey } from "@/lib/property-kind";
 import type { Locale } from "@/i18n/routing";
 import type { Guide } from "@/lib/guide";
 import { formatDistance } from "@/lib/distance";
@@ -56,11 +57,13 @@ export async function SectionContent({ section, property, locale, nearby = [] }:
     case "arrival":
       return <ArrivalContent section={section} property={property} locale={locale} />;
     case "wifi":
-      return <WifiContent section={section} locale={locale} />;
+      return <WifiContent section={section} property={property} locale={locale} />;
     case "departure":
       return <DepartureContent section={section} locale={locale} />;
     case "contacts":
       return <ContactsContent section={section} property={property} locale={locale} nearby={nearby} />;
+    case "house":
+      return <HouseContent section={section} locale={locale} photos={photos} />;
     case "prepare":
       return <PrepareContent section={section} property={property} locale={locale} />;
     case "equipment": {
@@ -98,10 +101,30 @@ export async function SectionContent({ section, property, locale, nearby = [] }:
   }
 }
 
+async function HouseContent({ section, locale, photos }: Omit<Props, "property"> & { photos: React.ReactNode }) {
+  const t = await getTranslations("House");
+  const breakfast = localizedWithLang(parseSectionData("house", section.data), "breakfast", locale);
+  return (
+    <div className="flex flex-col gap-4">
+      {breakfast && (
+        <dl className={card}>
+          <dt className={label}>{t("breakfast")}</dt>
+          <dd lang={breakfast.lang} className="text-lg font-semibold whitespace-pre-line">
+            {breakfast.text}
+          </dd>
+        </dl>
+      )}
+      <Body section={section} locale={locale} />
+      {photos}
+    </div>
+  );
+}
+
 async function ArrivalContent({ section, property, locale }: Props) {
   const t = await getTranslations("Arrival");
   const d = parseSectionData("arrival", section.data);
   const parking = localizedWithLang(d, "parking", locale);
+  const reception = localizedWithLang(d, "reception", locale);
 
   return (
     <div className="flex flex-col gap-4">
@@ -118,8 +141,16 @@ async function ArrivalContent({ section, property, locale }: Props) {
         )}
         {d.key_handover && (
           <div className={card}>
-            <dt className={label}>{t("keys")}</dt>
+            <dt className={label}>{t(kindKey("keys", property.kind))}</dt>
             <dd className="text-lg font-semibold">{t(`keyHandover.${d.key_handover}`)}</dd>
+          </div>
+        )}
+        {reception && (
+          <div className={card}>
+            <dt className={label}>{t("reception")}</dt>
+            <dd lang={reception.lang} className="text-lg font-semibold whitespace-pre-line">
+              {reception.text}
+            </dd>
           </div>
         )}
         {d.access_code && (
@@ -153,14 +184,14 @@ async function ArrivalContent({ section, property, locale }: Props) {
   );
 }
 
-async function WifiContent({ section, locale }: Omit<Props, "property">) {
+async function WifiContent({ section, property, locale }: Props) {
   const t = await getTranslations("Wifi");
   const d = parseSectionData("wifi", section.data);
 
   if (d.no_wifi) {
     return (
       <div className="flex flex-col gap-4">
-        <p className="text-lg">{t("noWifi")}</p>
+        <p className="text-lg">{t(kindKey("noWifi", property.kind))}</p>
         <Body section={section} locale={locale} />
       </div>
     );
@@ -230,7 +261,7 @@ async function ContactsContent({ section, property, locale, nearby = [] }: Props
       {hasHost && (
         <section aria-labelledby="host-title" className="flex flex-col gap-2">
           <h2 id="host-title" className="text-2xl">
-            {t("host")}
+            {t(kindKey("host", property.kind))}
           </h2>
           {property.contact_phone && (
             <a href={`tel:${property.contact_phone.replace(/\s/g, "")}`} className={linkRow}>

@@ -455,6 +455,7 @@ export type Database = {
           created_at: string
           host_id: string
           id: string
+          kind: Database["public"]["Enums"]["property_kind"]
           lat: number | null
           lng: number | null
           name: string
@@ -481,6 +482,7 @@ export type Database = {
           created_at?: string
           host_id: string
           id?: string
+          kind?: Database["public"]["Enums"]["property_kind"]
           lat?: number | null
           lng?: number | null
           name: string
@@ -507,6 +509,7 @@ export type Database = {
           created_at?: string
           host_id?: string
           id?: string
+          kind?: Database["public"]["Enums"]["property_kind"]
           lat?: number | null
           lng?: number | null
           name?: string
@@ -725,6 +728,7 @@ export type Database = {
         | "groceries"
         | "pharmacy"
         | "transport"
+      property_kind: "rental" | "hotel"
       property_status: "draft" | "published"
       section_type:
         | "arrival"
@@ -881,6 +885,7 @@ export const Constants = {
         "pharmacy",
         "transport",
       ],
+      property_kind: ["rental", "hotel"],
       property_status: ["draft", "published"],
       section_type: [
         "arrival",

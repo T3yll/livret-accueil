@@ -57,13 +57,19 @@ export const sectionDataSchemas = {
     parking_fr: text,
     parking_en: text,
     video_url: url,
+    // Hôtel, chambres d'hôtes : horaires de la réception (texte libre)
+    reception_fr: text,
+    reception_en: text,
   }),
   wifi: z.object({
     no_wifi: z.boolean().optional().catch(undefined),
     ssid: text,
     password: text,
   }),
-  house: z.object({}),
+  house: z.object({
+    breakfast_fr: text,
+    breakfast_en: text,
+  }),
   equipment: z.object({}),
   departure: z.object({
     checkout_time: time,
@@ -162,8 +168,17 @@ export function isSectionEmpty(section: SectionLike, locale: Locale): boolean {
   switch (section.type) {
     case "arrival": {
       const d = parseSectionData("arrival", section.data);
-      return !(d.checkin_from || d.key_handover || d.access_code || localized(d, "parking", locale) || d.video_url);
+      return !(
+        d.checkin_from ||
+        d.key_handover ||
+        d.access_code ||
+        localized(d, "parking", locale) ||
+        localized(d, "reception", locale) ||
+        d.video_url
+      );
     }
+    case "house":
+      return !localized(parseSectionData("house", section.data), "breakfast", locale);
     case "wifi": {
       const d = parseSectionData("wifi", section.data);
       return !(d.ssid || d.no_wifi);

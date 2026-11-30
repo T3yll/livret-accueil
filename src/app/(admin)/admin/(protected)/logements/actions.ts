@@ -18,6 +18,7 @@ import { missingForPublication } from "./publication";
 const propertySchema = z.object({
   host_id: z.uuid("Choisissez un hébergeur."),
   name: requiredText("Le nom est obligatoire."),
+  kind: z.enum(["rental", "hotel"]).default("rental"),
   address: optionalText,
   postal_code: optionalText,
   city: optionalText,

@@ -4,6 +4,8 @@
 import { closuresSchema, hoursSchema, type ClosuresInput, type HoursInput } from "./place-schedule";
 import { Constants } from "../types/database";
 
+export { distanceKm } from "./distance";
+
 // ============ CSV ============
 
 export type CsvRecord = { line: number; values: Record<string, string> };
@@ -256,11 +258,3 @@ export function placeKey(name: string, city: string | null): string {
 // Rang Nominatim (place_rank) : 30 = bâtiment ou lieu nommé, 26-27 = rue, 16-20 = commune.
 // En dessous de 26, le point est au centre de la commune : à corriger à la main.
 export const PRECISE_RANK = 26;
-
-export function distanceKm(a: { lat: number; lng: number }, b: { lat: number; lng: number }): number {
-  const rad = Math.PI / 180;
-  const dLat = (b.lat - a.lat) * rad;
-  const dLng = (b.lng - a.lng) * rad;
-  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLng / 2) ** 2;
-  return 2 * 6371 * Math.asin(Math.sqrt(h));
-}

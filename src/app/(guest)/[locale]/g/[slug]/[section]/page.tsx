@@ -9,6 +9,7 @@ import { getGuide } from "@/lib/guide";
 import { visibleSectionsOfType } from "@/lib/guide-view";
 import { healthPlaces } from "@/lib/places-view";
 import { isSectionType } from "@/lib/sections";
+import { kindKey } from "@/lib/property-kind";
 
 type Props = PageProps<"/[locale]/g/[slug]/[section]">;
 
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const guide = await getGuide(slug);
   const t = await getTranslations({ locale, namespace: "Sections" });
   return {
-    title: guide && isSectionType(section) ? `${t(section)} · ${guide.property.name}` : undefined,
+    title: guide && isSectionType(section) ? `${t(kindKey(section, guide.property.kind))} · ${guide.property.name}` : undefined,
     robots: { index: false, follow: false },
   };
 }
@@ -43,7 +44,7 @@ export default async function SectionPage({ params }: Props) {
       {guide.property.status === "draft" && <DraftNotice label={tGuide("draftNotice")} />}
       <div className="flex items-center gap-3">
         <IconBadge icon={SECTION_ICONS[type]} size={22} />
-        <h1 className="text-[28px] leading-tight">{t(type)}</h1>
+        <h1 className="text-[28px] leading-tight">{t(kindKey(type, guide.property.kind))}</h1>
       </div>
       <div className="flex flex-col gap-10">
         {sections.map((section) => (

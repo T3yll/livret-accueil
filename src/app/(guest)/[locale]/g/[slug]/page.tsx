@@ -2,6 +2,7 @@ import { ChevronRight, MapPin, Navigation, Phone, type LucideIcon } from "lucide
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { kindKey } from "@/lib/property-kind";
 import { notFound } from "next/navigation";
 import { DraftNotice } from "@/components/guide/guide-header";
 import { brand } from "@/config/brand";
@@ -157,7 +158,7 @@ export default async function GuidePage({ params }: PageProps<"/[locale]/g/[slug
                     className="flex min-h-14 items-center gap-3 px-4 py-2 hover:bg-stone focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary"
                   >
                     <IconBadge icon={SECTION_ICONS[type]} />
-                    <span className="flex-1 font-semibold">{tSections(type)}</span>
+                    <span className="flex-1 font-semibold">{tSections(kindKey(type, property.kind))}</span>
                     <ChevronRight size={20} className="text-muted" aria-hidden />
                   </Link>
                 </li>

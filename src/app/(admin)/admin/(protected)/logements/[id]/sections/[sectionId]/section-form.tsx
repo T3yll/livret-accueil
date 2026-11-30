@@ -74,6 +74,10 @@ export function SectionForm({ propertyId, section }: { propertyId: string; secti
             <TextArea label="Parking (FR)" name="parking_fr" lang="fr" rows={2} defaultValue={v("parking_fr")} />
             <TextArea label="Parking (EN)" name="parking_en" lang="en" rows={2} defaultValue={v("parking_en")} />
           </div>
+          <div className="grid gap-4 lg:grid-cols-2">
+            <TextArea label="Réception : horaires (FR)" name="reception_fr" lang="fr" rows={2} defaultValue={v("reception_fr")} hint="Hôtel ou chambres d'hôtes. Ex. 7 h – 22 h, sonnette la nuit" />
+            <TextArea label="Reception: hours (EN)" name="reception_en" lang="en" rows={2} defaultValue={v("reception_en")} hint="Ex. 7 am – 10 pm, night bell" />
+          </div>
           <Field
             label="Lien vers une vidéo d'accès (facultatif)"
             name="video_url"
@@ -83,6 +87,17 @@ export function SectionForm({ propertyId, section }: { propertyId: string; secti
             error={e.video_url}
             hint="Ex. vidéo YouTube non répertoriée. Elle s'ouvrira dans l'application du voyageur."
           />
+        </fieldset>
+      )}
+
+      {section.type === "house" && (
+        <fieldset className="flex max-w-2xl flex-col gap-4">
+          <legend className="mb-2 font-heading text-2xl">Petit-déjeuner</legend>
+          <p className="text-sm text-muted">Hôtel ou chambres d&apos;hôtes. Vide : rien ne s&apos;affiche.</p>
+          <div className="grid gap-4 lg:grid-cols-2">
+            <TextArea label="Petit-déjeuner (FR)" name="breakfast_fr" lang="fr" rows={2} defaultValue={v("breakfast_fr")} hint="Ex. 7 h 30 – 10 h en salle, 14 €" />
+            <TextArea label="Breakfast (EN)" name="breakfast_en" lang="en" rows={2} defaultValue={v("breakfast_en")} hint="Ex. 7.30 – 10 am in the dining room, €14" />
+          </div>
         </fieldset>
       )}
 

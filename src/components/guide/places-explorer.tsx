@@ -2,6 +2,7 @@
 
 import { CalendarDays, ChevronLeft, Heart, List, Map as MapIcon, Search, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
+import { kindKey, type PropertyKind } from "@/lib/property-kind";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { useSearchParams } from "next/navigation";
@@ -32,13 +33,14 @@ type Props = {
   origin: { lat: number; lng: number } | null;
   nowIso: string; // heure du serveur au rendu : même résultat au premier affichage côté navigateur
   originLabel: string; // nom du logement, affiché en permanence sous son marqueur
+  kind: PropertyKind;
 };
 
 const chip =
   "inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full border border-border bg-surface px-4 text-[15px] font-semibold " +
   "focus-visible:outline-2 focus-visible:outline-primary aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-white";
 
-export function PlacesExplorer({ slug, places, origin, nowIso, originLabel }: Props) {
+export function PlacesExplorer({ slug, places, origin, nowIso, originLabel, kind }: Props) {
   const t = useTranslations("Places");
   const locale = useLocale() as Locale;
   // L'état « ouvert aujourd'hui » suit l'heure réelle (minuit passé, page venue du cache…).
@@ -187,10 +189,10 @@ export function PlacesExplorer({ slug, places, origin, nowIso, originLabel }: Pr
             originLabel={originLabel}
             controlsHidden={Boolean(selected)}
             labels={{
-              yourStay: t("yourStay"),
+              yourStay: t(kindKey("yourStay", kind)),
               favorite: t("favorite", { name: curator.name }),
               locateMe: t("locateMe"),
-              showStay: t("showStay"),
+              showStay: t(kindKey("showStay", kind)),
               youAreHere: t("youAreHere"),
               locationDenied: t("locationDenied"),
               locationUnavailable: t("locationUnavailable"),

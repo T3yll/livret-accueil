@@ -49,6 +49,7 @@ export default async function PlacesPage({ params, searchParams }: Props) {
         origin={lat !== null && lng !== null ? { lat, lng } : null}
         nowIso={new Date().toISOString()}
         originLabel={guide.property.name}
+        kind={guide.property.kind}
       />
     </main>
   );

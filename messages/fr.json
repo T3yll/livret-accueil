@@ -25,7 +25,8 @@
     "departure": "Départ",
     "contacts": "Contacts utiles",
     "practical": "Infos pratiques",
-    "prepare": "Préparer mon séjour"
+    "prepare": "Préparer mon séjour",
+    "houseHotel": "L'hôtel"
   },
   "Arrival": {
     "checkinFrom": "À partir de {time}",
@@ -40,7 +41,9 @@
       "in_person": "Remise en main propre",
       "smart_lock": "Serrure à code",
       "other": "Voir les consignes ci-dessous"
-    }
+    },
+    "keysHotel": "Clé de la chambre",
+    "reception": "Réception"
   },
   "Wifi": {
     "network": "Réseau",
@@ -48,7 +51,8 @@
     "copy": "Copier le mot de passe",
     "copied": "Mot de passe copié",
     "copyFailed": "Copie impossible : sélectionnez le mot de passe",
-    "noWifi": "Ce logement n'a pas de Wi-Fi."
+    "noWifi": "Ce logement n'a pas de Wi-Fi.",
+    "noWifiHotel": "L'hôtel n'a pas de Wi-Fi."
   },
   "Departure": {
     "checkoutBefore": "Départ avant {time}"
@@ -62,7 +66,8 @@
     "firefighters": "Pompiers",
     "european": "Numéro d'urgence européen",
     "deaf": "Urgences pour personnes sourdes ou malentendantes (SMS)",
-    "pharmacy": "Pharmacie de garde"
+    "pharmacy": "Pharmacie de garde",
+    "hostHotel": "La réception"
   },
   "Places": {
     "title": "Bonnes adresses autour de vous",
@@ -145,7 +150,9 @@
       "distance": "Distance",
       "level": "Difficulté",
       "distanceValue": "{distance} à pied"
-    }
+    },
+    "yourStayHotel": "Votre hôtel",
+    "showStayHotel": "Voir l'hôtel"
   },
   "LanguageSwitcher": {
     "label": "Langue",
@@ -168,7 +175,9 @@
     "guideAddress": "Votre livret en ligne",
     "contact": "Votre hôte",
     "scanPlaces": "Scannez pour voir les bonnes adresses autour de vous",
-    "scanSection": "Scannez pour ouvrir : {section}"
+    "scanSection": "Scannez pour ouvrir : {section}",
+    "welcomeHotel": "Bienvenue",
+    "contactHotel": "La réception"
   },
   "Favorites": {
     "title": "Les coups de cœur de {name}",
@@ -267,5 +276,8 @@
   },
   "Equipment": {
     "listen": "Écouter l'explication"
+  },
+  "House": {
+    "breakfast": "Petit-déjeuner"
   }
 }

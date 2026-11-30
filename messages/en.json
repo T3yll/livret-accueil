@@ -25,7 +25,8 @@
     "departure": "Departure",
     "contacts": "Useful contacts",
     "practical": "Practical information",
-    "prepare": "Prepare your stay"
+    "prepare": "Prepare your stay",
+    "houseHotel": "The hotel"
   },
   "Arrival": {
     "checkinFrom": "From {time}",
@@ -40,7 +41,9 @@
       "in_person": "Handed over in person",
       "smart_lock": "Keypad lock",
       "other": "See the instructions below"
-    }
+    },
+    "keysHotel": "Room key",
+    "reception": "Reception"
   },
   "Wifi": {
     "network": "Network",
@@ -48,7 +51,8 @@
     "copy": "Copy password",
     "copied": "Password copied",
     "copyFailed": "Could not copy: please select the password",
-    "noWifi": "There is no Wi-Fi in this accommodation."
+    "noWifi": "There is no Wi-Fi in this accommodation.",
+    "noWifiHotel": "The hotel has no Wi-Fi."
   },
   "Departure": {
     "checkoutBefore": "Check-out before {time}"
@@ -62,7 +66,8 @@
     "firefighters": "Fire brigade",
     "european": "European emergency number",
     "deaf": "Emergency for deaf or hard-of-hearing people (text)",
-    "pharmacy": "Out-of-hours pharmacy"
+    "pharmacy": "Out-of-hours pharmacy",
+    "hostHotel": "Reception"
   },
   "Places": {
     "title": "Good places around you",
@@ -145,7 +150,9 @@
       "distance": "Distance",
       "level": "Difficulty",
       "distanceValue": "{distance} on foot"
-    }
+    },
+    "yourStayHotel": "Your hotel",
+    "showStayHotel": "Show the hotel"
   },
   "LanguageSwitcher": {
     "label": "Language",
@@ -168,7 +175,9 @@
     "guideAddress": "Your guide online",
     "contact": "Your host",
     "scanPlaces": "Scan to see good places nearby",
-    "scanSection": "Scan to open: {section}"
+    "scanSection": "Scan to open: {section}",
+    "welcomeHotel": "Welcome",
+    "contactHotel": "Reception"
   },
   "Favorites": {
     "title": "{name}'s favourites",
@@ -267,5 +276,8 @@
   },
   "Equipment": {
     "listen": "Listen to the explanation"
+  },
+  "House": {
+    "breakfast": "Breakfast"
   }
 }

@@ -64,9 +64,9 @@ export async function deleteEquipment(propertyId: string, sectionId: string) {
 
 // Champs du formulaire qui vont dans la colonne `data`, par type.
 const DATA_FIELDS: Record<SectionType, string[]> = {
-  arrival: ["checkin_from", "checkin_until", "key_handover", "access_code", "parking_fr", "parking_en", "video_url"],
+  arrival: ["checkin_from", "checkin_until", "key_handover", "access_code", "parking_fr", "parking_en", "video_url", "reception_fr", "reception_en"],
   wifi: ["no_wifi", "ssid", "password"],
-  house: [],
+  house: ["breakfast_fr", "breakfast_en"],
   equipment: [],
   departure: ["checkout_time"],
   contacts: [],

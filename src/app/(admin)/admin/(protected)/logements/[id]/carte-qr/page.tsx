@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
+import { kindKey } from "@/lib/property-kind";
 import { PrintButton } from "@/components/admin/print-button";
 import { Emblem } from "@/components/guide/emblem";
 import { brand } from "@/config/brand";
@@ -20,7 +21,7 @@ export default async function QrCardPage({ params, searchParams }: PageProps<"/a
   const { supabase } = await requireAdmin();
   const { data: property } = await supabase
     .from("properties")
-    .select("id, name, slug, welcome_fr, contact_phone, contact_email")
+    .select("id, name, slug, kind, welcome_fr, contact_phone, contact_email")
     .eq("id", id)
     .maybeSingle();
   if (!property) notFound();
@@ -34,8 +35,8 @@ export default async function QrCardPage({ params, searchParams }: PageProps<"/a
     getTranslations({ locale: "en", namespace: "Sections" }),
   ]);
   // La phrase sous le QR dit ce qu'il ouvre : le livret, la carte ou une section.
-  const scanFr = !page ? fr("scan") : page === "places" ? fr("scanPlaces") : fr("scanSection", { section: frSections(page) });
-  const scanEn = !page ? en("scan") : page === "places" ? en("scanPlaces") : en("scanSection", { section: enSections(page) });
+  const scanFr = !page ? fr("scan") : page === "places" ? fr("scanPlaces") : fr("scanSection", { section: frSections(kindKey(page, property.kind)) });
+  const scanEn = !page ? en("scan") : page === "places" ? en("scanPlaces") : en("scanSection", { section: enSections(kindKey(page, property.kind)) });
   const displayUrl = url.replace(/^https?:\/\//, "");
   // Au verso, l'adresse du livret entier, même quand le QR ouvre une page précise.
   const guideAddress = guideUrl(property.slug).replace(/^https?:\/\//, "");
@@ -90,9 +91,9 @@ export default async function QrCardPage({ params, searchParams }: PageProps<"/a
 
           <div className="flex flex-col items-center gap-[1.5mm]">
             <h2 className="font-heading text-[20pt] leading-tight">{fr("title")}</h2>
-            <p className="font-heading text-[13pt] text-muted italic">{fr("welcome")}</p>
+            <p className="font-heading text-[13pt] text-muted italic">{fr(kindKey("welcome", property.kind))}</p>
             <p lang="en" className="text-[8pt] text-muted">
-              {en("title")} · {en("welcome")}
+              {en("title")} · {en(kindKey("welcome", property.kind))}
             </p>
           </div>
 
@@ -154,7 +155,7 @@ export default async function QrCardPage({ params, searchParams }: PageProps<"/a
             {(property.contact_phone || property.contact_email) && (
               <div>
                 <p className="text-[8pt] tracking-[0.15em] text-muted uppercase">
-                  {fr("contact")} · <span lang="en">{en("contact")}</span>
+                  {fr(kindKey("contact", property.kind))} · <span lang="en">{en(kindKey("contact", property.kind))}</span>
                 </p>
                 {property.contact_phone && (
                   <p className="flex items-center gap-[2mm] text-[10pt]">
