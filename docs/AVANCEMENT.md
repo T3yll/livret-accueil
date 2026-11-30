@@ -215,7 +215,39 @@ pastille de séjour en tête des filtres de la carte (Séjour, Aujourd'hui, Tout
 Migrations : deux fichiers séparés quand une valeur d'enum est ajoutée puis utilisée. Elles sont datées après la
 précédente (ordre imposé par Supabase), pas à la date réelle.
 
+## Démo Gramat (voir `docs/BRIEF_DEMO_GRAMAT.md`, rendez-vous jeudi 3 décembre)
+
+### Étape 1 — Import d'adresses en masse ✅ (30 nov.)
+
+- Script `scripts/import-places.ts`, lancé en local : `npm run import:places -- data/places/<secteur>.csv [--dry-run]`.
+  Il lit la clé `SUPABASE_SERVICE_ROLE_KEY` dans `.env.local` (jamais `NEXT_PUBLIC_`, jamais sur Vercel).
+- Lecture du CSV, des horaires (`mon 09:00-12:00,14:00-18:00; tue-fri …; sun closed`) et des fermetures
+  (`2026-11-03..2027-03-31; 2026-12-25`) dans `src/lib/place-import.ts`, avec ses tests.
+- Géocodage quand lat/lng sont vides : le nom du lieu dans OpenStreetMap (Nominatim, 1 requête/s), puis l'adresse
+  dans la Base Adresse Nationale (`data.geopf.fr/geocodage`), puis l'adresse dans OpenStreetMap, sinon le centre
+  de la commune. Un résultat à plus de 15 km de la commune est écarté. Cache : `data/places/.geocode-cache.json`
+  (ignoré par git).
+- Relancer le script ne crée aucun doublon (clé : nom + commune, sans accents ni majuscules) et ne touche pas
+  aux corrections faites dans l'admin : une colonne vide n'efface rien, une adresse qui a déjà une position
+  n'est pas regéocodée, `hours_verified=false` garde la date de vérification, horaires et fermetures ne sont
+  remplacés que si la colonne est remplie. Vérifié : la relance sur Gramat donne 54 adresses « inchangées ».
+- Migration `20261201000500` : `places.source` et `places.internal_notes` (rubrique « Pour moi seulement »
+  dans l'admin, jamais dans `get_guide`).
+- **Gramat importé** : 52 adresses créées, Gouffre de Padirac et Forêt des Singes mises à jour (site, description,
+  adresse ; Padirac passe en « Activité »). Toutes en « horaires à vérifier » : aucune n'a d'horaires vérifiés.
+  22 adresses ont été retrouvées sur des sources publiques (Tourisme Occitanie, Gault&Millau, annuaires) et
+  corrigées dans le CSV ; les adresses peu sûres sont signalées dans les notes internes.
+- **Positions à corriger dans l'admin** (la relance ne les signale plus, d'où la liste ici) :
+  - au centre de la commune : randonnée de l'Alzou (point de départ inconnu), La Quercynoise (ZA du Périé),
+    Boulangerie Béziat, Lot en Vrac, Taxi AB Plus. Autoire et Loubressac : le centre du village est juste.
+  - sur la bonne rue sans le numéro : La Cuisine d'Alain, Crêperie chez B.B., Pizzeria Les Gourmands,
+    GT-LOC, Pharmacie du Causse, Remparts de Rocamadour, Les Graines de Clayrac, GAEC La Croix du Pech.
+    Le marché (place de la Halle) est bien placé.
+- **À vérifier par Rémi** : Taxi AB Plus (introuvable en ligne), Crêperie chez B.B. (peut-être fermée).
+
 ## Prochaine étape
+
+0. **Démo Gramat** : étape 2 (logement de l'Hostellerie du Causse), puis carte QR, puis vérifications.
 
 1. Domaine définitif dans Vercel (`conciergerie-des-deux-vallees.fr` ou sous-domaine), DNS, puis
    `NEXT_PUBLIC_SITE_URL` mis à jour et redéploiement **avant d'imprimer les cartes QR**.
