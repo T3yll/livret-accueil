@@ -267,7 +267,8 @@ précédente (ordre imposé par Supabase), pas à la date réelle.
   Gramat, Remparts de Rocamadour, Grottes de Lacave. **Pas de photo de couverture** pour l'instant.
 - Vérifié sur 375 px en FR et EN : accueil, section L'hôtel, contacts (« La réception »), carte (« Votre hôtel »),
   le gîte de démo garde « Votre hôte ».
-- **Next.js** : la construction signale une faille modérée (cache `use cache`, non utilisé ici), corrigée en 16.4.6.
+- **Next.js mis à jour en 16.4.6** (faille modérée du cache `use cache`, non utilisé ici) : `npm audit` sans faille,
+  tests, lint et construction OK.
 
 ## Prochaine étape
 
