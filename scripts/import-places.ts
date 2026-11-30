@@ -65,9 +65,34 @@ async function nominatim(params: Record<string, string>): Promise<Hit | null> {
   return hit;
 }
 
-// Lieu nommé d'abord (« Gouffre de Padirac, Padirac »), puis l'adresse, puis le centre de la commune.
+// Base Adresse Nationale (IGN, service public) : la référence pour les adresses françaises, y compris
+// les lieux-dits de campagne qu'OpenStreetMap ne connaît pas. Type : numéro, rue (sans numéro) ou lieu-dit.
+type BanHit = Hit & { type: "housenumber" | "street" | "locality" | "municipality"; city: string };
+async function ban(address: string, postcode: string | null): Promise<BanHit | null> {
+  const params = { q: address, ...(postcode ? { postcode } : {}) };
+  const key = "ban:" + JSON.stringify(params);
+  if (key in cache) return cache[key] as BanHit | null;
+  const query = new URLSearchParams({ ...params, limit: "1" });
+  const res = await fetch(`https://data.geopf.fr/geocodage/search?${query}`);
+  if (!res.ok) throw new Error(`Géocodage BAN : réponse ${res.status}`);
+  const { features } = (await res.json()) as {
+    features: { geometry: { coordinates: [number, number] }; properties: { label: string; score: number; type: BanHit["type"]; city: string } }[];
+  };
+  const f = features[0];
+  const hit =
+    f && f.properties.score >= 0.5
+      ? { lng: f.geometry.coordinates[0], lat: f.geometry.coordinates[1], rank: 0, label: f.properties.label, type: f.properties.type, city: f.properties.city }
+      : null;
+  cache[key] = hit;
+  mkdirSync(dirname(CACHE_FILE), { recursive: true });
+  writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 1));
+  return hit;
+}
+
+// Lieu nommé d'abord (« Gouffre de Padirac, Padirac » dans OpenStreetMap), puis l'adresse dans la Base
+// Adresse Nationale, puis l'adresse dans OpenStreetMap, et en dernier recours le centre de la commune.
 // Un résultat à plus de 15 km du centre de la commune est écarté (homonyme ailleurs).
-async function geocode(place: ImportedPlace): Promise<{ hit: Hit; how: "nom" | "adresse" | "commune" } | null> {
+async function geocode(place: ImportedPlace): Promise<{ hit: Hit; how: "nom" | "adresse" | "rue" | "commune" } | null> {
   const center = await nominatim({ city: place.city, ...(place.postal_code ? { postalcode: place.postal_code } : {}), country: "France" });
   const near = (hit: Hit | null) => hit && (!center || distanceKm(hit, center) <= 15);
 
@@ -77,6 +102,10 @@ async function geocode(place: ImportedPlace): Promise<{ hit: Hit; how: "nom" | "
   // Une adresse réduite au code postal et à la commune ne dit rien de plus que le centre.
   const street = place.address?.replace(/\b\d{5}\b/, "").replace(place.city, "").replace(/[\s,]+/g, "");
   if (place.address && street) {
+    const fromBan = await ban(place.address, place.postal_code);
+    if (fromBan && near(fromBan) && fromBan.type !== "municipality") {
+      return { hit: fromBan, how: fromBan.type === "street" ? "rue" : "adresse" };
+    }
     const byAddress = await nominatim({ q: place.address });
     if (near(byAddress) && byAddress!.rank >= PRECISE_RANK) return { hit: byAddress!, how: "adresse" };
   }
@@ -97,6 +126,7 @@ const report = {
   errors: [] as string[],
   warnings: [] as string[],
   approximate: [] as string[],
+  street: [] as string[],
   notFound: [] as string[],
 };
 
@@ -132,6 +162,7 @@ async function main() {
           throw new Error("coordonnées introuvables : remplir lat/lng dans le CSV");
         }
         ({ lat, lng } = found.hit);
+        if (found.how === "rue") report.street.push(`${label} → ${found.hit.label} (rue trouvée, pas le numéro)`);
         if (found.how === "commune") report.approximate.push(`${label} → centre de ${place.city} (${place.address ?? "pas d'adresse"})`);
       }
 
@@ -216,6 +247,7 @@ main()
     section(`Adresses ${dryRun ? "à mettre à jour" : "mises à jour"}`, report.updated);
     console.log(`\nInchangées : ${report.unchanged.length}`);
     section("Positions approximatives, à corriger dans l'admin", report.approximate);
+    section("Placées sur la bonne rue, sans le numéro : à vérifier", report.street);
     section("Adresses introuvables", report.notFound);
     section("Avertissements", report.warnings);
     section("Erreurs (ligne non importée)", report.errors);

@@ -346,6 +346,7 @@ export type Database = {
           hike_duration_min: number | null
           hours_verified_at: string | null
           id: string
+          internal_notes: string | null
           is_experience: boolean
           lat: number
           lng: number
@@ -360,7 +361,6 @@ export type Database = {
           practical_note_en: string | null
           practical_note_fr: string | null
           source: string | null
-          internal_notes: string | null
           trail_url: string | null
           updated_at: string
           website: string | null
@@ -384,6 +384,7 @@ export type Database = {
           hike_duration_min?: number | null
           hours_verified_at?: string | null
           id?: string
+          internal_notes?: string | null
           is_experience?: boolean
           lat: number
           lng: number
@@ -398,7 +399,6 @@ export type Database = {
           practical_note_en?: string | null
           practical_note_fr?: string | null
           source?: string | null
-          internal_notes?: string | null
           trail_url?: string | null
           updated_at?: string
           website?: string | null
@@ -422,6 +422,7 @@ export type Database = {
           hike_duration_min?: number | null
           hours_verified_at?: string | null
           id?: string
+          internal_notes?: string | null
           is_experience?: boolean
           lat?: number
           lng?: number
@@ -436,7 +437,6 @@ export type Database = {
           practical_note_en?: string | null
           practical_note_fr?: string | null
           source?: string | null
-          internal_notes?: string | null
           trail_url?: string | null
           updated_at?: string
           website?: string | null
