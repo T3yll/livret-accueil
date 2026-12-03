@@ -289,6 +289,12 @@ précédente (ordre imposé par Supabase), pas à la date réelle.
   internes), **non validées** : elles restent « à vérifier » jusqu'à validation par Rémi. Fermetures d'hiver saisies
   (Lacave, Rocher des Aigles, Forêt des Singes, centre aquarécréatif, Grand Couvent). Google bloque la lecture
   automatique (CAPTCHA) : les horaires restants sont à relever à la main.
+- **Horaires dictés par Rémi (3 déc.)** : 18 adresses saisies et validées ; Béziat devenue Boulangerie C Romain,
+  Chez B.B. devenue Crêperie Le Rozel ; Boucherie de la Halle, La Cuisine d'Alain, Les P'tits Virolos et Lot en Vrac
+  archivés (fermés) ; GAEC La Croix du Pech, musée du coiffeur et office de tourisme fermés temporairement
+  (fermeture saisie jusqu'au 31 déc. 2027, à raccourcir). Horaires des marchés aux truffes mis à jour en base
+  (Cuzance, Gramat + 10 janv. 2027, Lalbenque 13 h 30-15 h 30, Martel, Souillac) ; **pas reportés** dans
+  `supabase/data/2026-11-marches-truffes.sql`. Toutes les adresses de la base sont rattachées à l'hôtel (`all: true`).
 
 ## Prochaine étape
 
