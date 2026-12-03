@@ -275,7 +275,7 @@ précédente (ordre imposé par Supabase), pas à la date réelle.
 - Carte A6 recto verso de l'admin, vérifiée sur le site en ligne : 105 × 148 mm par face, rien ne dépasse, message
   d'accueil entier au verso, « La réception » et ses coordonnées, QR vers
   `livret-accueil.vercel.app/g/kpexqh3m-hostellerie-du-causse`. Rien à développer.
-- Imprimée directement par Rémi (pas de fichier PDF gardé). **Scan sur iPhone et Android à confirmer.**
+- Imprimée directement par Rémi (pas de fichier PDF gardé). Scan de la carte papier vérifié par Rémi sur iPhone et Android.
 - La carte porte l'adresse `vercel.app` : elle reste valable après le branchement du domaine définitif, mais une
   carte de vrai mois d'essai sera à réimprimer avec le domaine.
 
