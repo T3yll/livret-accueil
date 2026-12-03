@@ -279,6 +279,17 @@ précédente (ordre imposé par Supabase), pas à la date réelle.
 - La carte porte l'adresse `vercel.app` : elle reste valable après le branchement du domaine définitif, mais une
   carte de vrai mois d'essai sera à réimprimer avec le domaine.
 
+### Avant le rendez-vous (3 déc.) — photos et horaires
+
+- **Photos** : les 55 adresses de l'hôtel en ont une, toutes sous licence libre (Wikimedia Commons), crédit affiché.
+  Lieu même quand il existe ; sinon photo de la commune (halle, église de Gramat…) ou du produit (fromage
+  Rocamadour, noix) pour les fermes. Scripts `photos:find` puis `photos:apply` (choix manuels dans
+  `data/photos/<slug>.choices.json`). Pas de photos Google ni des sites des commerces (droits).
+- **Horaires** : 17 adresses complétées depuis des sources publiques et OpenStreetMap (source dans les notes
+  internes), **non validées** : elles restent « à vérifier » jusqu'à validation par Rémi. Fermetures d'hiver saisies
+  (Lacave, Rocher des Aigles, Forêt des Singes, centre aquarécréatif, Grand Couvent). Google bloque la lecture
+  automatique (CAPTCHA) : les horaires restants sont à relever à la main.
+
 ## Prochaine étape
 
 0. **Démo Gramat** : vérifications de l'étape 5 ; accès hébergeur (étape 4) non commencé, donc pas montré. Photo de couverture et coups de cœur à valider.

@@ -26,6 +26,16 @@
         "how": "nom"
       },
       {
+        "title": "Gramat - Gare - 1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Gramat_-_Gare_-_1.jpg/1280px-Gramat_-_Gare_-_1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Gare_-_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6351,
+        "height": 4238,
+        "how": "nom"
+      },
+      {
         "title": "Gare de Gramat par Cramos.JPG",
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gare_de_Gramat_par_Cramos.JPG/1280px-Gare_de_Gramat_par_Cramos.JPG",
         "page": "https://commons.wikimedia.org/wiki/File:Gare_de_Gramat_par_Cramos.JPG",
@@ -36,13 +46,23 @@
         "how": "nom"
       },
       {
-        "title": "Gramat - Gare - 1.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Gramat_-_Gare_-_1.jpg/1280px-Gramat_-_Gare_-_1.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Gare_-_1.jpg",
+        "title": "Halle marchandise de la gar de Gramat par Cramos.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Halle_marchandise_de_la_gar_de_Gramat_par_Cramos.JPG/1280px-Halle_marchandise_de_la_gar_de_Gramat_par_Cramos.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_marchandise_de_la_gar_de_Gramat_par_Cramos.JPG",
         "license": "CC BY-SA 4.0",
-        "artist": "Benjamin Smith",
-        "width": 6351,
-        "height": 4238,
+        "artist": "Cramos",
+        "width": 4000,
+        "height": 2667,
+        "how": "nom"
+      },
+      {
+        "title": "Gare de Gramat.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gare_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gare_de_Gramat.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Prolepses",
+        "width": 1280,
+        "height": 946,
         "how": "nom"
       }
     ]
@@ -54,34 +74,64 @@
     "category": "restaurant",
     "candidates": [
       {
-        "title": "Gare Gramat quai.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Gare_Gramat_quai.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Gare_Gramat_quai.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Prolepses",
-        "width": 1280,
-        "height": 960,
-        "how": "proche"
-      },
-      {
-        "title": "Gare de Gramat.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gare_de_Gramat.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Gare_de_Gramat.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Prolepses",
-        "width": 1280,
-        "height": 946,
-        "how": "proche"
-      },
-      {
-        "title": "Gramat - Église Saint-Pierre - 09.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Gramat_-_%C3%89glise_Saint-Pierre_-_09.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_09.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_09.jpg",
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
         "license": "CC BY-SA 4.0",
         "artist": "Benjamin Smith",
-        "width": 6667,
-        "height": 4448,
-        "how": "proche"
+        "width": 6683,
+        "height": 4459,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
+        "height": 2304,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
+        "how": "commune"
       }
     ]
   },
@@ -130,24 +180,64 @@
     "category": "restaurant",
     "candidates": [
       {
-        "title": "Gare de Gramat.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gare_de_Gramat.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Gare_de_Gramat.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Prolepses",
-        "width": 1280,
-        "height": 946,
-        "how": "proche"
-      },
-      {
-        "title": "Gramat - Église Saint-Pierre - 09.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Gramat_-_%C3%89glise_Saint-Pierre_-_09.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_09.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_09.jpg",
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
         "license": "CC BY-SA 4.0",
         "artist": "Benjamin Smith",
-        "width": 6667,
-        "height": 4448,
-        "how": "proche"
+        "width": 6683,
+        "height": 4459,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
+        "height": 2304,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
+        "how": "commune"
       }
     ]
   },
@@ -158,43 +248,63 @@
     "category": "bike_rental",
     "candidates": [
       {
-        "title": "Gramat - Église Saint-Pierre - 09.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Gramat_-_%C3%89glise_Saint-Pierre_-_09.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_09.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_09.jpg",
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
         "license": "CC BY-SA 4.0",
         "artist": "Benjamin Smith",
-        "width": 6667,
-        "height": 4448,
-        "how": "proche"
-      },
-      {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -206,43 +316,63 @@
     "category": "hiking",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -254,43 +384,63 @@
     "category": "producer",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -302,43 +452,63 @@
     "category": "groceries",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -350,43 +520,63 @@
     "category": "shop",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -398,43 +588,63 @@
     "category": "transport",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -446,43 +656,63 @@
     "category": "restaurant",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -494,43 +724,63 @@
     "category": "groceries",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -542,43 +792,63 @@
     "category": "market",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -590,43 +860,63 @@
     "category": "restaurant",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -638,43 +928,63 @@
     "category": "groceries",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -686,43 +996,63 @@
     "category": "restaurant",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -734,43 +1064,63 @@
     "category": "restaurant",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -782,43 +1132,63 @@
     "category": "pharmacy",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -830,43 +1200,63 @@
     "category": "groceries",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -878,43 +1268,63 @@
     "category": "groceries",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -926,43 +1336,63 @@
     "category": "restaurant",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -974,43 +1404,63 @@
     "category": "shop",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat office tourisme.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gramat_office_tourisme.jpg/1280px-Gramat_office_tourisme.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_office_tourisme.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Père Igor",
+        "width": 3058,
+        "height": 2294,
+        "how": "nom"
+      },
+      {
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
-        "how": "commune"
-      },
-      {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       }
     ]
@@ -1022,43 +1472,63 @@
     "category": "shop",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -1070,43 +1540,63 @@
     "category": "heritage",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -1118,43 +1608,63 @@
     "category": "groceries",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -1166,43 +1676,63 @@
     "category": "activity",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -1214,43 +1744,63 @@
     "category": "health",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -1262,43 +1812,63 @@
     "category": "pharmacy",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -1310,43 +1880,63 @@
     "category": "kids_leisure",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -1358,44 +1948,64 @@
     "category": "family",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
+        "title": "Cerf axis Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Cerf_axis_Gramat.jpg/1280px-Cerf_axis_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cerf_axis_Gramat.jpg",
+        "license": "CC BY 2.5",
+        "artist": "V. Mourre User:120",
+        "width": 1452,
+        "height": 800,
+        "how": "nom"
+      },
+      {
+        "title": "Canis lupus Gramat 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Canis_lupus_Gramat_2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Canis_lupus_Gramat_2.jpg",
         "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
+        "artist": "Julien 31",
+        "width": 1200,
+        "height": 900,
+        "how": "nom"
+      },
+      {
+        "title": "Bison bison Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bison_bison_Gramat.jpg/1280px-Bison_bison_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bison_bison_Gramat.jpg",
+        "license": "CC BY 2.5",
+        "artist": "V. Mourre User:120",
+        "width": 2048,
+        "height": 1536,
+        "how": "nom"
+      },
+      {
+        "title": "Bison Bonasus Gramat.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Bison_Bonasus_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bison_Bonasus_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Julien_31",
         "width": 1024,
-        "height": 682,
-        "how": "commune"
+        "height": 768,
+        "how": "nom"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
-        "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
-        "height": 2304,
-        "how": "commune"
+        "title": "Lynx gramat.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lynx_gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lynx_gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Julien 31",
+        "width": 1200,
+        "height": 685,
+        "how": "nom"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
-        "how": "commune"
-      },
-      {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
-        "how": "commune"
+        "title": "Canis lupus meute Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Canis_lupus_meute_Gramat.jpg/1280px-Canis_lupus_meute_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Canis_lupus_meute_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Julien 31",
+        "width": 1600,
+        "height": 1200,
+        "how": "nom"
       }
     ]
   },
@@ -1404,14 +2014,116 @@
     "name": "Les Graines de Clayrac",
     "city": "Bio",
     "category": "producer",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Mairie bio lot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mairie_bio_lot.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mairie_bio_lot.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Thierry46",
+        "width": 866,
+        "height": 599,
+        "how": "commune"
+      },
+      {
+        "title": "Ortoargazkia-aireportua-2017.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Ortoargazkia-aireportua-2017.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Ortoargazkia-aireportua-2017.png",
+        "license": "CC BY 3.0",
+        "artist": "Eusko Jaurlaritza / Gobierno Vasco. geoEuskadi",
+        "width": 954,
+        "height": 644,
+        "how": "commune"
+      },
+      {
+        "title": "Author bio picture.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Author_bio_picture.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Author_bio_picture.jpg",
+        "license": "CC BY 4.0",
+        "artist": "Derek J Moore",
+        "width": 1280,
+        "height": 960,
+        "how": "commune"
+      },
+      {
+        "title": "360° panoramas Estonian University of Life Sciences, research.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/360%C2%B0_panoramas_Estonian_University_of_Life_Sciences%2C_research.jpg/1280px-360%C2%B0_panoramas_Estonian_University_of_Life_Sciences%2C_research.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:360%C2%B0_panoramas_Estonian_University_of_Life_Sciences,_research.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Lauri Veerde",
+        "width": 15260,
+        "height": 7630,
+        "how": "commune"
+      },
+      {
+        "title": "Biology-0001.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Biology-0001.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Biology-0001.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "MathKnight",
+        "width": 1049,
+        "height": 829,
+        "how": "commune"
+      }
+    ]
   },
   "1eec0878-d19d-41ce-829d-e9b59f108cb5": {
     "id": "1eec0878-d19d-41ce-829d-e9b59f108cb5",
     "name": "GAEC La Croix du Pech",
     "city": "Thégra",
     "category": "producer",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Chateau eglise thegra.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Chateau_eglise_thegra.jpg/1280px-Chateau_eglise_thegra.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Chateau_eglise_thegra.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Thierry46",
+        "width": 1305,
+        "height": 1055,
+        "how": "commune"
+      },
+      {
+        "title": "Thégra Hotel de Ville.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Th%C3%A9gra_Hotel_de_Ville.jpg/1280px-Th%C3%A9gra_Hotel_de_Ville.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9gra_Hotel_de_Ville.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Abxbay",
+        "width": 4000,
+        "height": 3000,
+        "how": "commune"
+      },
+      {
+        "title": "11 OCC - Lot - Thégra (2014-05-30 12-59-58).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/11_OCC_-_Lot_-_Th%C3%A9gra_%282014-05-30_12-59-58%29.jpg/1280px-11_OCC_-_Lot_-_Th%C3%A9gra_%282014-05-30_12-59-58%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:11_OCC_-_Lot_-_Th%C3%A9gra_(2014-05-30_12-59-58).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Johan Allard",
+        "width": 3185,
+        "height": 2389,
+        "how": "commune"
+      },
+      {
+        "title": "46317-Thégra-Routes-Hydro.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/46317-Th%C3%A9gra-Routes-Hydro.png/1280px-46317-Th%C3%A9gra-Routes-Hydro.png",
+        "page": "https://commons.wikimedia.org/wiki/File:46317-Th%C3%A9gra-Routes-Hydro.png",
+        "license": "CC BY-SA 4.0",
+        "artist": "Roland45",
+        "width": 3507,
+        "height": 2480,
+        "how": "commune"
+      },
+      {
+        "title": "11 OCC - Lot - Thégra (2014-05-30 13-01-41).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/11_OCC_-_Lot_-_Th%C3%A9gra_%282014-05-30_13-01-41%29.jpg/1280px-11_OCC_-_Lot_-_Th%C3%A9gra_%282014-05-30_13-01-41%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:11_OCC_-_Lot_-_Th%C3%A9gra_(2014-05-30_13-01-41).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Johan Allard",
+        "width": 3283,
+        "height": 1847,
+        "how": "commune"
+      }
+    ]
   },
   "37665c9f-faec-428e-a329-bd4603c44418": {
     "id": "37665c9f-faec-428e-a329-bd4603c44418",
@@ -1419,6 +2131,16 @@
     "city": "Alvignac",
     "category": "producer",
     "candidates": [
+      {
+        "title": "Pavillon eaux alvignac.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Pavillon_eaux_alvignac.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Pavillon_eaux_alvignac.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Thierry46",
+        "width": 1201,
+        "height": 651,
+        "how": "commune"
+      },
       {
         "title": "Ecole alvignac maternelle.jpg",
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ecole_alvignac_maternelle.jpg/1280px-Ecole_alvignac_maternelle.jpg",
@@ -1440,13 +2162,23 @@
         "how": "commune"
       },
       {
-        "title": "Ecole alvignac.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ecole_alvignac.jpg/1280px-Ecole_alvignac.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Ecole_alvignac.jpg",
+        "title": "Alvignac maison sante.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Alvignac_maison_sante.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Alvignac_maison_sante.jpg",
         "license": "CC BY-SA 4.0",
         "artist": "Thierry46",
-        "width": 1339,
-        "height": 867,
+        "width": 1255,
+        "height": 676,
+        "how": "commune"
+      },
+      {
+        "title": "Alvignac vue cause nud vers nord ouest.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Alvignac_vue_cause_nud_vers_nord_ouest.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Alvignac_vue_cause_nud_vers_nord_ouest.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Thierry46",
+        "width": 1223,
+        "height": 1091,
         "how": "commune"
       },
       {
@@ -1468,6 +2200,16 @@
     "category": "producer",
     "candidates": [
       {
+        "title": "Pavillon eaux alvignac.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Pavillon_eaux_alvignac.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Pavillon_eaux_alvignac.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Thierry46",
+        "width": 1201,
+        "height": 651,
+        "how": "commune"
+      },
+      {
         "title": "Ecole alvignac maternelle.jpg",
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ecole_alvignac_maternelle.jpg/1280px-Ecole_alvignac_maternelle.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Ecole_alvignac_maternelle.jpg",
@@ -1488,13 +2230,23 @@
         "how": "commune"
       },
       {
-        "title": "Ecole alvignac.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ecole_alvignac.jpg/1280px-Ecole_alvignac.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Ecole_alvignac.jpg",
+        "title": "Alvignac maison sante.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Alvignac_maison_sante.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Alvignac_maison_sante.jpg",
         "license": "CC BY-SA 4.0",
         "artist": "Thierry46",
-        "width": 1339,
-        "height": 867,
+        "width": 1255,
+        "height": 676,
+        "how": "commune"
+      },
+      {
+        "title": "Alvignac vue cause nud vers nord ouest.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Alvignac_vue_cause_nud_vers_nord_ouest.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Alvignac_vue_cause_nud_vers_nord_ouest.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Thierry46",
+        "width": 1223,
+        "height": 1091,
         "how": "commune"
       },
       {
@@ -1516,44 +2268,54 @@
     "category": "activity",
     "candidates": [
       {
-        "title": "Rocamadour 88.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Rocamadour_88.jpg/1280px-Rocamadour_88.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_88.jpg",
+        "title": "Rocamadour - L'Hospitalet 16.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Rocamadour_-_L%27Hospitalet_16.jpg/1280px-Rocamadour_-_L%27Hospitalet_16.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_-_L%27Hospitalet_16.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Krzysztof Golik",
+        "artist": "Tylwyth Eldar",
         "width": 6000,
         "height": 4000,
-        "how": "proche"
+        "how": "nom"
       },
       {
-        "title": "Ruines de Hôpital de l'Hospitalet 01.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ruines_de_H%C3%B4pital_de_l%27Hospitalet_01.jpg/1280px-Ruines_de_H%C3%B4pital_de_l%27Hospitalet_01.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Ruines_de_H%C3%B4pital_de_l%27Hospitalet_01.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Krzysztof Golik",
-        "width": 6000,
-        "height": 4000,
-        "how": "proche"
+        "title": "Rocamadour AOC.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Rocamadour_AOC.jpg/1280px-Rocamadour_AOC.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_AOC.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Myrabella",
+        "width": 2362,
+        "height": 1772,
+        "how": "commune"
       },
       {
-        "title": "Ruines de Hôpital de l'Hospitalet 02.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ruines_de_H%C3%B4pital_de_l%27Hospitalet_02.jpg/1280px-Ruines_de_H%C3%B4pital_de_l%27Hospitalet_02.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Ruines_de_H%C3%B4pital_de_l%27Hospitalet_02.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Krzysztof Golik",
-        "width": 6000,
-        "height": 4000,
-        "how": "proche"
+        "title": "Rocamadour, Lot, Midi-Pyrénées, france.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg/1280px-Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour,_Lot,_Midi-Pyr%C3%A9n%C3%A9es,_france.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Dynamosquito from France",
+        "width": 3648,
+        "height": 2736,
+        "how": "commune"
       },
       {
-        "title": "Ruines de Hôpital de l'Hospitalet 03.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ruines_de_H%C3%B4pital_de_l%27Hospitalet_03.jpg/1280px-Ruines_de_H%C3%B4pital_de_l%27Hospitalet_03.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Ruines_de_H%C3%B4pital_de_l%27Hospitalet_03.jpg",
+        "title": "Rocamadour port.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Rocamadour_port.jpg/1280px-Rocamadour_port.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_port.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Krzysztof Golik",
-        "width": 6000,
-        "height": 4000,
-        "how": "proche"
+        "artist": "Elgaard",
+        "width": 1920,
+        "height": 1080,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour.20200313.1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rocamadour.20200313.1.jpg/1280px-Rocamadour.20200313.1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour.20200313.1.jpg",
+        "license": "CC0",
+        "artist": "Vesperal.vertigo",
+        "width": 3840,
+        "height": 2160,
+        "how": "commune"
       }
     ]
   },
@@ -1574,24 +2336,44 @@
         "how": "nom"
       },
       {
-        "title": "Escaliers au cite religieuse de Rocamadour.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Escaliers_au_cite_religieuse_de_Rocamadour.jpg/1280px-Escaliers_au_cite_religieuse_de_Rocamadour.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Escaliers_au_cite_religieuse_de_Rocamadour.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Krzysztof Golik",
-        "width": 5813,
-        "height": 3844,
-        "how": "nom"
+        "title": "Rocamadour AOC.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Rocamadour_AOC.jpg/1280px-Rocamadour_AOC.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_AOC.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Myrabella",
+        "width": 2362,
+        "height": 1772,
+        "how": "commune"
       },
       {
-        "title": "Triforia au cite religieuse de Rocamadour.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Triforia_au_cite_religieuse_de_Rocamadour.jpg/1280px-Triforia_au_cite_religieuse_de_Rocamadour.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Triforia_au_cite_religieuse_de_Rocamadour.jpg",
+        "title": "Rocamadour, Lot, Midi-Pyrénées, france.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg/1280px-Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour,_Lot,_Midi-Pyr%C3%A9n%C3%A9es,_france.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Dynamosquito from France",
+        "width": 3648,
+        "height": 2736,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour port.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Rocamadour_port.jpg/1280px-Rocamadour_port.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_port.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Krzysztof Golik",
-        "width": 5503,
-        "height": 3502,
-        "how": "nom"
+        "artist": "Elgaard",
+        "width": 1920,
+        "height": 1080,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour.20200313.1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rocamadour.20200313.1.jpg/1280px-Rocamadour.20200313.1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour.20200313.1.jpg",
+        "license": "CC0",
+        "artist": "Vesperal.vertigo",
+        "width": 3840,
+        "height": 2160,
+        "how": "commune"
       }
     ]
   },
@@ -1622,6 +2404,16 @@
         "how": "nom"
       },
       {
+        "title": "Rocher des aigles - Neophron percnopterus 21.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rocher_des_aigles_-_Neophron_percnopterus_21.jpg/1280px-Rocher_des_aigles_-_Neophron_percnopterus_21.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocher_des_aigles_-_Neophron_percnopterus_21.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Tylwyth Eldar",
+        "width": 2497,
+        "height": 1722,
+        "how": "nom"
+      },
+      {
         "title": "Rocher des aigles - Neophron percnopterus 02.jpg",
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Rocher_des_aigles_-_Neophron_percnopterus_02.jpg/1280px-Rocher_des_aigles_-_Neophron_percnopterus_02.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Rocher_des_aigles_-_Neophron_percnopterus_02.jpg",
@@ -1632,13 +2424,13 @@
         "how": "nom"
       },
       {
-        "title": "Rocher des aigles - Neophron percnopterus 21.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rocher_des_aigles_-_Neophron_percnopterus_21.jpg/1280px-Rocher_des_aigles_-_Neophron_percnopterus_21.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocher_des_aigles_-_Neophron_percnopterus_21.jpg",
+        "title": "Rocher des aigles - Neophron percnopterus 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Rocher_des_aigles_-_Neophron_percnopterus_03.jpg/1280px-Rocher_des_aigles_-_Neophron_percnopterus_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocher_des_aigles_-_Neophron_percnopterus_03.jpg",
         "license": "CC BY-SA 4.0",
         "artist": "Tylwyth Eldar",
-        "width": 2497,
-        "height": 1722,
+        "width": 3409,
+        "height": 2285,
         "how": "nom"
       }
     ]
@@ -1648,70 +2440,550 @@
     "name": "La Ferme des Campagnes",
     "city": "Rocamadour",
     "category": "producer",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Rocamadour AOC.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Rocamadour_AOC.jpg/1280px-Rocamadour_AOC.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_AOC.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Myrabella",
+        "width": 2362,
+        "height": 1772,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour, Lot, Midi-Pyrénées, france.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg/1280px-Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour,_Lot,_Midi-Pyr%C3%A9n%C3%A9es,_france.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Dynamosquito from France",
+        "width": 3648,
+        "height": 2736,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour port.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Rocamadour_port.jpg/1280px-Rocamadour_port.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_port.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Elgaard",
+        "width": 1920,
+        "height": 1080,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour.20200313.1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rocamadour.20200313.1.jpg/1280px-Rocamadour.20200313.1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour.20200313.1.jpg",
+        "license": "CC0",
+        "artist": "Vesperal.vertigo",
+        "width": 3840,
+        "height": 2160,
+        "how": "commune"
+      }
+    ]
   },
   "97d6fc15-444b-478c-8010-9be67a4ff58f": {
     "id": "97d6fc15-444b-478c-8010-9be67a4ff58f",
     "name": "La Ferme de Borie",
     "city": "Miers",
     "category": "producer",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Miers mairie 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Miers_mairie_2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Miers_mairie_2.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Thierry46",
+        "width": 1126,
+        "height": 845,
+        "how": "commune"
+      },
+      {
+        "title": "Miers mairie.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Miers_mairie.JPG/1280px-Miers_mairie.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Miers_mairie.JPG",
+        "license": "CC BY-SA 4.0",
+        "artist": "Velvet",
+        "width": 2800,
+        "height": 1823,
+        "how": "commune"
+      }
+    ]
   },
   "4c09bbe1-e1f1-4239-a84c-9d957d697308": {
     "id": "4c09bbe1-e1f1-4239-a84c-9d957d697308",
     "name": "La Grange aux Truffes",
     "city": "Padirac",
     "category": "producer",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Padirac - Château.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Padirac_-_Ch%C3%A2teau.JPG/1280px-Padirac_-_Ch%C3%A2teau.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Padirac_-_Ch%C3%A2teau.JPG",
+        "license": "CC BY-SA 3.0",
+        "artist": "Pymouss",
+        "width": 3488,
+        "height": 2326,
+        "how": "commune"
+      },
+      {
+        "title": "Padirac - Gouffre - 09.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Padirac_-_Gouffre_-_09.jpg/1280px-Padirac_-_Gouffre_-_09.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Padirac_-_Gouffre_-_09.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6300,
+        "height": 4500,
+        "how": "commune"
+      },
+      {
+        "title": "Padirac - Gouffre - 07.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Padirac_-_Gouffre_-_07.jpg/1280px-Padirac_-_Gouffre_-_07.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Padirac_-_Gouffre_-_07.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6300,
+        "height": 4500,
+        "how": "commune"
+      },
+      {
+        "title": "Padirac - Gouffre - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Padirac_-_Gouffre_-_03.jpg/1280px-Padirac_-_Gouffre_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Padirac_-_Gouffre_-_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6395,
+        "height": 4267,
+        "how": "commune"
+      },
+      {
+        "title": "Padirac - Gouffre - 11.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Padirac_-_Gouffre_-_11.jpg/1280px-Padirac_-_Gouffre_-_11.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Padirac_-_Gouffre_-_11.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 5377,
+        "height": 4468,
+        "how": "commune"
+      }
+    ]
   },
   "4207b9ae-1515-4eb5-af91-7d667dc135d9": {
     "id": "4207b9ae-1515-4eb5-af91-7d667dc135d9",
     "name": "L'Auberge du Gouffre",
     "city": "Padirac",
     "category": "restaurant",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Padirac - Château.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Padirac_-_Ch%C3%A2teau.JPG/1280px-Padirac_-_Ch%C3%A2teau.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Padirac_-_Ch%C3%A2teau.JPG",
+        "license": "CC BY-SA 3.0",
+        "artist": "Pymouss",
+        "width": 3488,
+        "height": 2326,
+        "how": "commune"
+      },
+      {
+        "title": "Padirac - Gouffre - 09.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Padirac_-_Gouffre_-_09.jpg/1280px-Padirac_-_Gouffre_-_09.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Padirac_-_Gouffre_-_09.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6300,
+        "height": 4500,
+        "how": "commune"
+      },
+      {
+        "title": "Padirac - Gouffre - 07.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Padirac_-_Gouffre_-_07.jpg/1280px-Padirac_-_Gouffre_-_07.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Padirac_-_Gouffre_-_07.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6300,
+        "height": 4500,
+        "how": "commune"
+      },
+      {
+        "title": "Padirac - Gouffre - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Padirac_-_Gouffre_-_03.jpg/1280px-Padirac_-_Gouffre_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Padirac_-_Gouffre_-_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6395,
+        "height": 4267,
+        "how": "commune"
+      },
+      {
+        "title": "Padirac - Gouffre - 11.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Padirac_-_Gouffre_-_11.jpg/1280px-Padirac_-_Gouffre_-_11.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Padirac_-_Gouffre_-_11.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 5377,
+        "height": 4468,
+        "how": "commune"
+      }
+    ]
   },
   "6b0b5f54-9b18-4f7d-8d23-c7c0559cfd59": {
     "id": "6b0b5f54-9b18-4f7d-8d23-c7c0559cfd59",
     "name": "Ferme La Borie d'Imbert",
     "city": "Rocamadour",
     "category": "producer",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Rocamadour AOC.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Rocamadour_AOC.jpg/1280px-Rocamadour_AOC.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_AOC.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Myrabella",
+        "width": 2362,
+        "height": 1772,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour, Lot, Midi-Pyrénées, france.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg/1280px-Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour,_Lot,_Midi-Pyr%C3%A9n%C3%A9es,_france.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Dynamosquito from France",
+        "width": 3648,
+        "height": 2736,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour port.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Rocamadour_port.jpg/1280px-Rocamadour_port.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_port.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Elgaard",
+        "width": 1920,
+        "height": 1080,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour.20200313.1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rocamadour.20200313.1.jpg/1280px-Rocamadour.20200313.1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour.20200313.1.jpg",
+        "license": "CC0",
+        "artist": "Vesperal.vertigo",
+        "width": 3840,
+        "height": 2160,
+        "how": "commune"
+      }
+    ]
   },
   "1c276017-5ba4-41ec-ba01-4a8fec8b074b": {
     "id": "1c276017-5ba4-41ec-ba01-4a8fec8b074b",
     "name": "Village d'Autoire",
     "city": "Autoire",
     "category": "heritage",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Autoire 13.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Autoire_13.jpg/1280px-Autoire_13.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Autoire_13.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Dorian Claeys",
+        "width": 2048,
+        "height": 1536,
+        "how": "nom"
+      },
+      {
+        "title": "Autoire.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Autoire.jpg/1280px-Autoire.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Autoire.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Evelyneaguilera",
+        "width": 3648,
+        "height": 2056,
+        "how": "nom"
+      },
+      {
+        "title": "Autoire River 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Autoire_River_04.jpg/1280px-Autoire_River_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Autoire_River_04.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Krzysztof Golik",
+        "width": 4534,
+        "height": 3023,
+        "how": "commune"
+      },
+      {
+        "title": "Autoire River 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Autoire_River_03.jpg/1280px-Autoire_River_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Autoire_River_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Krzysztof Golik",
+        "width": 3105,
+        "height": 2070,
+        "how": "commune"
+      },
+      {
+        "title": "Autoire River 06.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Autoire_River_06.jpg/1280px-Autoire_River_06.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Autoire_River_06.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Krzysztof Golik",
+        "width": 3000,
+        "height": 2000,
+        "how": "commune"
+      },
+      {
+        "title": "Autoire River 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Autoire_River_01.jpg/1280px-Autoire_River_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Autoire_River_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Krzysztof Golik",
+        "width": 4045,
+        "height": 2697,
+        "how": "commune"
+      }
+    ]
   },
   "1e6dd2b4-2ae3-4971-b472-6b40f16d3cdf": {
     "id": "1e6dd2b4-2ae3-4971-b472-6b40f16d3cdf",
     "name": "Moulin de Cougnaguet",
     "city": "Calès",
     "category": "heritage",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Moulin de Cougnaguet 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Moulin_de_Cougnaguet_02.jpg/1280px-Moulin_de_Cougnaguet_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moulin_de_Cougnaguet_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Krzysztof Golik",
+        "width": 6000,
+        "height": 4000,
+        "how": "nom"
+      },
+      {
+        "title": "Moulin de Cougnaguet 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Moulin_de_Cougnaguet_04.jpg/1280px-Moulin_de_Cougnaguet_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moulin_de_Cougnaguet_04.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Krzysztof Golik",
+        "width": 6000,
+        "height": 4000,
+        "how": "nom"
+      },
+      {
+        "title": "Moulin de Cougnaguet 06.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Moulin_de_Cougnaguet_06.jpg/1280px-Moulin_de_Cougnaguet_06.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moulin_de_Cougnaguet_06.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Krzysztof Golik",
+        "width": 6000,
+        "height": 4000,
+        "how": "nom"
+      },
+      {
+        "title": "Calès Moulin de Cougnaguet3.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cal%C3%A8s_Moulin_de_Cougnaguet3.JPG/1280px-Cal%C3%A8s_Moulin_de_Cougnaguet3.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Cal%C3%A8s_Moulin_de_Cougnaguet3.JPG",
+        "license": "Public domain",
+        "artist": "Torsade de Pointes",
+        "width": 2560,
+        "height": 1920,
+        "how": "nom"
+      },
+      {
+        "title": "Moulin de Cougnaguet 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Moulin_de_Cougnaguet_03.jpg/1280px-Moulin_de_Cougnaguet_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moulin_de_Cougnaguet_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Krzysztof Golik",
+        "width": 6000,
+        "height": 4000,
+        "how": "nom"
+      },
+      {
+        "title": "Moulin de Cougnaguet 05.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Moulin_de_Cougnaguet_05.jpg/1280px-Moulin_de_Cougnaguet_05.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moulin_de_Cougnaguet_05.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Krzysztof Golik",
+        "width": 6000,
+        "height": 4000,
+        "how": "nom"
+      }
+    ]
   },
   "c6a07f7e-9e82-4632-824d-c4480be084f6": {
     "id": "c6a07f7e-9e82-4632-824d-c4480be084f6",
     "name": "Loubressac",
     "city": "Loubressac",
     "category": "heritage",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Loubressac 17.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Loubressac_17.jpg/1280px-Loubressac_17.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Loubressac_17.jpg",
+        "license": "CC BY-SA 2.5",
+        "artist": "Christophe.Finot",
+        "width": 2592,
+        "height": 1680,
+        "how": "nom"
+      },
+      {
+        "title": "Fromage Brique Loubressac, Société Fromagere de Loubressac (France).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Fromage_Brique_Loubressac%2C_Soci%C3%A9t%C3%A9_Fromagere_de_Loubressac_%28France%29.jpg/1280px-Fromage_Brique_Loubressac%2C_Soci%C3%A9t%C3%A9_Fromagere_de_Loubressac_%28France%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Fromage_Brique_Loubressac,_Soci%C3%A9t%C3%A9_Fromagere_de_Loubressac_(France).jpg",
+        "license": "CC BY 4.0",
+        "artist": "Juan Emilio Prades Bel",
+        "width": 5184,
+        "height": 3888,
+        "how": "nom"
+      },
+      {
+        "title": "View of Loubressac from Route de la Grèze, 2004.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/View_of_Loubressac_from_Route_de_la_Gr%C3%A8ze%2C_2004.jpg/1280px-View_of_Loubressac_from_Route_de_la_Gr%C3%A8ze%2C_2004.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:View_of_Loubressac_from_Route_de_la_Gr%C3%A8ze,_2004.jpg",
+        "license": "CC0",
+        "artist": "DimiTalen",
+        "width": 2101,
+        "height": 1503,
+        "how": "nom"
+      },
+      {
+        "title": "Mazerolles loubressac 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mazerolles_loubressac_04.jpg/1280px-Mazerolles_loubressac_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mazerolles_loubressac_04.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Liberliger",
+        "width": 4608,
+        "height": 3072,
+        "how": "nom"
+      },
+      {
+        "title": "Loubressac 15.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Loubressac_15.jpg/1280px-Loubressac_15.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Loubressac_15.jpg",
+        "license": "CC BY-SA 2.5",
+        "artist": "Christophe.Finot",
+        "width": 2590,
+        "height": 1740,
+        "how": "nom"
+      },
+      {
+        "title": "Loubressac-Autoire.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Loubressac-Autoire.JPG/1280px-Loubressac-Autoire.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Loubressac-Autoire.JPG",
+        "license": "CC0",
+        "artist": "Royonx",
+        "width": 4724,
+        "height": 2652,
+        "how": "nom"
+      }
+    ]
   },
   "0f3eb9ce-1c48-44ea-896f-bd3aca1c6c44": {
     "id": "0f3eb9ce-1c48-44ea-896f-bd3aca1c6c44",
     "name": "Fromagerie Étoile du Quercy",
     "city": "Loubressac",
     "category": "producer",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Loubressac 17.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Loubressac_17.jpg/1280px-Loubressac_17.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Loubressac_17.jpg",
+        "license": "CC BY-SA 2.5",
+        "artist": "Christophe.Finot",
+        "width": 2592,
+        "height": 1680,
+        "how": "commune"
+      },
+      {
+        "title": "View of Loubressac from Route de la Grèze, 2004.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/View_of_Loubressac_from_Route_de_la_Gr%C3%A8ze%2C_2004.jpg/1280px-View_of_Loubressac_from_Route_de_la_Gr%C3%A8ze%2C_2004.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:View_of_Loubressac_from_Route_de_la_Gr%C3%A8ze,_2004.jpg",
+        "license": "CC0",
+        "artist": "DimiTalen",
+        "width": 2101,
+        "height": 1503,
+        "how": "commune"
+      },
+      {
+        "title": "Loubressac 15.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Loubressac_15.jpg/1280px-Loubressac_15.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Loubressac_15.jpg",
+        "license": "CC BY-SA 2.5",
+        "artist": "Christophe.Finot",
+        "width": 2590,
+        "height": 1740,
+        "how": "commune"
+      },
+      {
+        "title": "Loubressac-Autoire.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Loubressac-Autoire.JPG/1280px-Loubressac-Autoire.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Loubressac-Autoire.JPG",
+        "license": "CC0",
+        "artist": "Royonx",
+        "width": 4724,
+        "height": 2652,
+        "how": "commune"
+      },
+      {
+        "title": "Loubressac 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Loubressac_01.jpg/1280px-Loubressac_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Loubressac_01.jpg",
+        "license": "CC BY-SA 2.5",
+        "artist": "Christophe.Finot",
+        "width": 2355,
+        "height": 1844,
+        "how": "commune"
+      },
+      {
+        "title": "Loubressac 11.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Loubressac_11.jpg/1280px-Loubressac_11.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Loubressac_11.jpg",
+        "license": "CC BY-SA 2.5",
+        "artist": "Christophe.Finot",
+        "width": 2592,
+        "height": 1944,
+        "how": "commune"
+      }
+    ]
   },
   "1fb4797f-18d0-4c09-bfbf-965e0ce07508": {
     "id": "1fb4797f-18d0-4c09-bfbf-965e0ce07508",
     "name": "Carennac",
     "city": "Carennac",
     "category": "heritage",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Carennac, vue générale.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Carennac%2C_vue_g%C3%A9n%C3%A9rale.JPG/1280px-Carennac%2C_vue_g%C3%A9n%C3%A9rale.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Carennac,_vue_g%C3%A9n%C3%A9rale.JPG",
+        "license": "CC BY-SA 3.0",
+        "artist": "LPLT",
+        "width": 2288,
+        "height": 1712,
+        "how": "nom"
+      },
+      {
+        "title": "Carennac 28.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Carennac_28.jpg/1280px-Carennac_28.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carennac_28.jpg",
+        "license": "CC BY-SA 2.5",
+        "artist": "Christophe.Finot",
+        "width": 2546,
+        "height": 1665,
+        "how": "nom"
+      },
+      {
+        "title": "Carennac - Tympan.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Carennac_-_Tympan.jpg/1280px-Carennac_-_Tympan.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carennac_-_Tympan.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "A1AA1A",
+        "width": 5424,
+        "height": 3616,
+        "how": "nom"
+      }
+    ]
   },
   "c105f321-2c53-45eb-bd92-07f7fee0dbf3": {
     "id": "c105f321-2c53-45eb-bd92-07f7fee0dbf3",
@@ -1720,43 +2992,63 @@
     "category": "shop",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
+        "title": "Gramat - Vue depuis l'avenue Louis Mazet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg/1280px-Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Vue_depuis_l%27avenue_Louis_Mazet.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6683,
+        "height": 4459,
         "how": "commune"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "commune"
+      },
+      {
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "commune"
+      },
+      {
+        "title": "Halle de Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Halle_de_Gramat.jpg/1280px-Halle_de_Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_de_Gramat.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kickray",
+        "width": 3072,
         "height": 2304,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
         "how": "commune"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Église Saint-Pierre - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg/1280px-Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_%C3%89glise_Saint-Pierre_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
+        "artist": "Benjamin Smith",
+        "width": 5729,
+        "height": 4426,
         "how": "commune"
       }
     ]
@@ -1768,44 +3060,54 @@
     "category": "market",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
-        "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
-        "how": "commune"
+        "title": "Gramat - Halle - 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gramat_-_Halle_-_04.jpg/1280px-Gramat_-_Halle_-_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_04.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Benjamin Smith",
+        "width": 5284,
+        "height": 4391,
+        "how": "nom"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
+        "title": "Gramat - Halle - 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gramat_-_Halle_-_01.jpg/1280px-Gramat_-_Halle_-_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_01.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
-        "height": 2304,
-        "how": "commune"
+        "artist": "Benjamin Smith",
+        "width": 6422,
+        "height": 4285,
+        "how": "nom"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
+        "title": "Gramat - Halle - 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gramat_-_Halle_-_03.jpg/1280px-Gramat_-_Halle_-_03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_03.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
-        "how": "commune"
+        "artist": "Benjamin Smith",
+        "width": 5918,
+        "height": 4438,
+        "how": "nom"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
+        "title": "Gramat - Halle - 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Gramat_-_Halle_-_02.jpg/1280px-Gramat_-_Halle_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gramat_-_Halle_-_02.jpg",
         "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
-        "how": "commune"
+        "artist": "Benjamin Smith",
+        "width": 5651,
+        "height": 4237,
+        "how": "nom"
+      },
+      {
+        "title": "Placa del mercat cubèrt-Gramat.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Placa_del_mercat_cub%C3%A8rt-Gramat.jpg/1280px-Placa_del_mercat_cub%C3%A8rt-Gramat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Placa_del_mercat_cub%C3%A8rt-Gramat.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Jiròni B.",
+        "width": 1600,
+        "height": 1200,
+        "how": "nom"
       }
     ]
   },
@@ -1816,44 +3118,44 @@
     "category": "hiking",
     "candidates": [
       {
-        "title": "Montfaucon vue causse frau.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montfaucon_vue_causse_frau.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Montfaucon_vue_causse_frau.jpg",
+        "title": "Moulin du Saut.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moulin_du_Saut.jpg/1280px-Moulin_du_Saut.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moulin_du_Saut.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Prolepses",
+        "width": 2424,
+        "height": 2424,
+        "how": "nom"
+      },
+      {
+        "title": "Moulin du Saut 2 Stevage.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Moulin_du_Saut_2_Stevage.jpg/1280px-Moulin_du_Saut_2_Stevage.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moulin_du_Saut_2_Stevage.jpg",
         "license": "CC BY-SA 3.0",
-        "artist": "Thierry46",
-        "width": 1024,
-        "height": 682,
-        "how": "commune"
+        "artist": "Steve Bennett",
+        "width": 3326,
+        "height": 2068,
+        "how": "nom"
       },
       {
-        "title": "Causse du Quercy, Rocamadour.JPG",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Causse_du_Quercy%2C_Rocamadour.JPG/1280px-Causse_du_Quercy%2C_Rocamadour.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File:Causse_du_Quercy,_Rocamadour.JPG",
-        "license": "CC BY-SA 4.0",
-        "artist": "Babsy",
-        "width": 3456,
-        "height": 2304,
-        "how": "commune"
+        "title": "Moulin du Saut 1 Stevage.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moulin_du_Saut_1_Stevage.jpg/1280px-Moulin_du_Saut_1_Stevage.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moulin_du_Saut_1_Stevage.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Steve Bennett",
+        "width": 3872,
+        "height": 2592,
+        "how": "nom"
       },
       {
-        "title": "Rocamadour causse de Gramat 2025-20250912 140600.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_140600.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 3264,
-        "height": 2448,
-        "how": "commune"
-      },
-      {
-        "title": "Rocamadour causse de Gramat 2025-20250912 114110.jpg",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg/1280px-Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_causse_de_Gramat_2025-20250912_114110.jpg",
-        "license": "CC BY-SA 4.0",
-        "artist": "Franck-fnba",
-        "width": 4080,
-        "height": 3060,
-        "how": "commune"
+        "title": "Moulin du Saut 4 Stevage.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Moulin_du_Saut_4_Stevage.jpg/1280px-Moulin_du_Saut_4_Stevage.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moulin_du_Saut_4_Stevage.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Steve Bennett",
+        "width": 3872,
+        "height": 2592,
+        "how": "nom"
       }
     ]
   },
@@ -1862,20 +3164,153 @@
     "name": "Remparts du château de Rocamadour",
     "city": "Rocamadour",
     "category": "heritage",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Rocamadour AOC.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Rocamadour_AOC.jpg/1280px-Rocamadour_AOC.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_AOC.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Myrabella",
+        "width": 2362,
+        "height": 1772,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour, Lot, Midi-Pyrénées, france.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg/1280px-Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour,_Lot,_Midi-Pyr%C3%A9n%C3%A9es,_france.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Dynamosquito from France",
+        "width": 3648,
+        "height": 2736,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour port.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Rocamadour_port.jpg/1280px-Rocamadour_port.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_port.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Elgaard",
+        "width": 1920,
+        "height": 1080,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour.20200313.1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rocamadour.20200313.1.jpg/1280px-Rocamadour.20200313.1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour.20200313.1.jpg",
+        "license": "CC0",
+        "artist": "Vesperal.vertigo",
+        "width": 3840,
+        "height": 2160,
+        "how": "commune"
+      }
+    ]
   },
   "d81dfbcc-0678-4091-ba3a-b04927d7b240": {
     "id": "d81dfbcc-0678-4091-ba3a-b04927d7b240",
     "name": "Ferme Lacoste",
     "city": "Rocamadour",
     "category": "producer",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Rocamadour AOC.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Rocamadour_AOC.jpg/1280px-Rocamadour_AOC.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_AOC.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Myrabella",
+        "width": 2362,
+        "height": 1772,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour, Lot, Midi-Pyrénées, france.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg/1280px-Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour,_Lot,_Midi-Pyr%C3%A9n%C3%A9es,_france.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Dynamosquito from France",
+        "width": 3648,
+        "height": 2736,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour port.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Rocamadour_port.jpg/1280px-Rocamadour_port.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour_port.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Elgaard",
+        "width": 1920,
+        "height": 1080,
+        "how": "commune"
+      },
+      {
+        "title": "Rocamadour.20200313.1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rocamadour.20200313.1.jpg/1280px-Rocamadour.20200313.1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rocamadour.20200313.1.jpg",
+        "license": "CC0",
+        "artist": "Vesperal.vertigo",
+        "width": 3840,
+        "height": 2160,
+        "how": "commune"
+      }
+    ]
   },
   "59633dcc-9eea-490e-80eb-6cd184ccd335": {
     "id": "59633dcc-9eea-490e-80eb-6cd184ccd335",
     "name": "Grottes de Lacave",
     "city": "Lacave",
     "category": "activity",
-    "candidates": []
+    "candidates": [
+      {
+        "title": "Stalactites (Grottes de Lacave - Lot - France).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Stalactites_%28Grottes_de_Lacave_-_Lot_-_France%29.jpg/1280px-Stalactites_%28Grottes_de_Lacave_-_Lot_-_France%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Stalactites_(Grottes_de_Lacave_-_Lot_-_France).jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "GaMip",
+        "width": 4000,
+        "height": 3000,
+        "how": "nom"
+      },
+      {
+        "title": "Lacave - Grottes de Lacave 136.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Lacave_-_Grottes_de_Lacave_136.jpg/1280px-Lacave_-_Grottes_de_Lacave_136.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lacave_-_Grottes_de_Lacave_136.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Tylwyth Eldar",
+        "width": 6000,
+        "height": 4000,
+        "how": "nom"
+      },
+      {
+        "title": "Lacave - Grottes de Lacave 129.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Lacave_-_Grottes_de_Lacave_129.jpg/1280px-Lacave_-_Grottes_de_Lacave_129.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lacave_-_Grottes_de_Lacave_129.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Tylwyth Eldar",
+        "width": 6000,
+        "height": 4000,
+        "how": "nom"
+      },
+      {
+        "title": "46 Lot Grottes de Lacave Salle de l Elephant et Cierge pascal 600 50 mod.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/46_Lot_Grottes_de_Lacave_Salle_de_l_Elephant_et_Cierge_pascal_600_50_mod.jpg/1280px-46_Lot_Grottes_de_Lacave_Salle_de_l_Elephant_et_Cierge_pascal_600_50_mod.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:46_Lot_Grottes_de_Lacave_Salle_de_l_Elephant_et_Cierge_pascal_600_50_mod.jpg",
+        "license": "CC0",
+        "artist": "scaned by User:JYB Devot from vintage postcard",
+        "width": 3276,
+        "height": 2037,
+        "how": "nom"
+      },
+      {
+        "title": "Lacave - Grottes de Lacave 06.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Lacave_-_Grottes_de_Lacave_06.jpg/1280px-Lacave_-_Grottes_de_Lacave_06.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lacave_-_Grottes_de_Lacave_06.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Tylwyth Eldar",
+        "width": 6000,
+        "height": 4000,
+        "how": "nom"
+      }
+    ]
   }
 }

@@ -5,7 +5,7 @@
 //
 // Choix : la première photo du lieu lui-même ; à défaut, une photo de la commune, en alternant pour que
 // deux adresses voisines n'aient pas la même. Un fichier data/photos/<slug>.choices.json peut imposer un
-// choix ({ "<nom de l'adresse>": <numéro de candidate, à partir de 0> } ou null pour n'en mettre aucune).
+// choix ({ "<nom de l'adresse>": <numéro de candidate, à partir de 0> }, un fichier Commons « File:… », ou null).
 // Une adresse qui a déjà une photo n'est jamais modifiée.
 
 import { existsSync, readFileSync } from "node:fs";
@@ -34,7 +34,25 @@ type Entry = { id: string; name: string; city: string | null; candidates: Candid
 
 const found: Record<string, Entry> = JSON.parse(readFileSync(`data/photos/${slug}.json`, "utf8"));
 const choicesFile = `data/photos/${slug}.choices.json`;
-const choices: Record<string, number | null> = existsSync(choicesFile) ? JSON.parse(readFileSync(choicesFile, "utf8")) : {};
+const choices: Record<string, number | string | null> = existsSync(choicesFile) ? JSON.parse(readFileSync(choicesFile, "utf8")) : {};
+
+// Un fichier précis de Commons, avec sa licence et son auteur.
+async function commonsFile(title: string): Promise<Candidate | undefined> {
+  const query = new URLSearchParams({ action: "query", format: "json", titles: title, prop: "imageinfo", iiprop: "url|extmetadata", iiurlwidth: "1280" });
+  const res = await fetch(`https://commons.wikimedia.org/w/api.php?${query}`, { headers: { "User-Agent": "livret-accueil-dev/1.0" } });
+  const page = Object.values(((await res.json()) as { query: { pages: Record<string, { imageinfo?: { thumburl: string; descriptionurl: string; extmetadata?: Record<string, { value: string }> }[] }> } }).query.pages)[0];
+  const info = page?.imageinfo?.[0];
+  if (!info) return undefined;
+  const strip = (h?: string) => (h ?? "").replace(/<[^>]+>/g, "").replace(/s+/g, " ").trim();
+  return {
+    title: title.replace(/^File:/, ""),
+    url: info.thumburl.split("?")[0],
+    page: info.descriptionurl,
+    license: strip(info.extmetadata?.LicenseShortName?.value),
+    artist: strip(info.extmetadata?.Artist?.value).slice(0, 80) || "auteur inconnu",
+    how: "choisie",
+  };
+}
 
 // « Gramat - Halle - 04.jpg » → « Gramat - Halle »
 const caption = (title: string) =>
@@ -53,8 +71,8 @@ async function main() {
 
     let pick: Candidate | undefined;
     if (entry.name in choices) {
-      const index = choices[entry.name];
-      pick = index === null ? undefined : entry.candidates[index];
+      const choice = choices[entry.name];
+      pick = choice === null ? undefined : typeof choice === "string" ? await commonsFile(choice) : entry.candidates[choice];
     } else {
       pick = entry.candidates.find((c) => c.how === "nom");
       if (!pick) {
