@@ -242,7 +242,8 @@
     "datesSubmit": "Voir ce qui sera ouvert",
     "reopen": "Revoir la vidéo de {name}",
     "watch": "La vidéo de bienvenue de {name}",
-    "videoOffline": "Pas de réseau pour la vidéo. Voici ce que je vous dis :"
+    "videoOffline": "Pas de réseau pour la vidéo. Voici ce que je vous dis :",
+    "reopenNoVideo": "Revoir le message de {name}"
   },
   "Prepare": {
     "provided": "Ce qui est fourni",

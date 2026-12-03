@@ -14,7 +14,9 @@
     "typecheck": "tsc --noEmit",
     "db:types": "supabase gen types typescript --linked --schema public > src/types/database.ts",
     "import:places": "tsx scripts/import-places.ts",
-    "create:property": "tsx scripts/create-property.ts"
+    "create:property": "tsx scripts/create-property.ts",
+    "photos:find": "tsx scripts/find-place-photos.ts",
+    "photos:apply": "tsx scripts/apply-place-photos.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

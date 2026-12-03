@@ -13,14 +13,24 @@ import { WelcomeReopen } from "./welcome-reopen";
 
 // Les coups de cœur, dès l'accueil du livret : grandes cartes à faire défiler, signées par
 // quelqu'un du coin. C'est la valeur du livret face aux outils génériques.
-export async function FavoritesCarousel({ slug, places, locale }: { slug: string; places: PlaceWithDistance[]; locale: Locale }) {
+export async function FavoritesCarousel({
+  slug,
+  places,
+  locale,
+  hasVideo,
+}: {
+  slug: string;
+  places: PlaceWithDistance[];
+  locale: Locale;
+  hasVideo: boolean;
+}) {
   if (places.length === 0) return null;
   const [t, tPlaces] = await Promise.all([getTranslations("Favorites"), getTranslations("Places")]);
 
   return (
     <section aria-labelledby="favorites-title" className="flex flex-col gap-4">
       <div className="flex items-center gap-3">
-        <WelcomeReopen size={48} />
+        <WelcomeReopen size={48} hasVideo={hasVideo} />
         <div className="flex flex-col">
           <h2 id="favorites-title" className="text-[28px] leading-tight">
             {t("title", { name: curator.name })}

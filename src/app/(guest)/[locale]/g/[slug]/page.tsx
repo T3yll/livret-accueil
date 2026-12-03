@@ -128,7 +128,12 @@ export default async function GuidePage({ params }: PageProps<"/[locale]/g/[slug
         )}
 
         {/* Juste après les accès rapides (arrivée, Wi-Fi…) : les coups de cœur, visibles sans chercher. */}
-        <FavoritesCarousel slug={slug} places={places.filter((p) => p.is_favorite)} locale={locale} />
+        <FavoritesCarousel
+          slug={slug}
+          places={places.filter((p) => p.is_favorite)}
+          locale={locale}
+          hasVideo={Boolean(property.welcome_video_path_fr || property.welcome_video_path_en)}
+        />
 
         {/* Les expériences datées, seulement quand le voyageur a donné ses dates (rien sinon). */}
         <StayExperiences slug={slug} places={places.filter((p) => p.is_experience && p.events.length > 0)} />

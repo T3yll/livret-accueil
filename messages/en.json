@@ -242,7 +242,8 @@
     "datesSubmit": "See what will be open",
     "reopen": "Watch {name}'s video again",
     "watch": "{name}'s welcome video",
-    "videoOffline": "No signal for the video. Here is what I say:"
+    "videoOffline": "No signal for the video. Here is what I say:",
+    "reopenNoVideo": "See {name}'s welcome again"
   },
   "Prepare": {
     "provided": "What's provided",
