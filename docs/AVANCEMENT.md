@@ -270,9 +270,18 @@ précédente (ordre imposé par Supabase), pas à la date réelle.
 - **Next.js mis à jour en 16.4.6** (faille modérée du cache `use cache`, non utilisé ici) : `npm audit` sans faille,
   tests, lint et construction OK.
 
+### Étape 3 — Carte QR de l'hôtel (3 déc.)
+
+- Carte A6 recto verso de l'admin, vérifiée sur le site en ligne : 105 × 148 mm par face, rien ne dépasse, message
+  d'accueil entier au verso, « La réception » et ses coordonnées, QR vers
+  . Rien à développer.
+- Imprimée directement par Rémi (pas de fichier PDF gardé). **Scan sur iPhone et Android à confirmer.**
+- La carte porte l'adresse  : elle reste valable après le branchement du domaine définitif, mais une
+  carte de vrai mois d'essai sera à réimprimer avec le domaine.
+
 ## Prochaine étape
 
-0. **Démo Gramat** : étape 3 (carte QR de l'hôtel), puis vérifications. Photo de couverture et coups de cœur à valider.
+0. **Démo Gramat** : vérifications de l'étape 5 ; accès hébergeur (étape 4) non commencé, donc pas montré. Photo de couverture et coups de cœur à valider.
 
 1. Domaine définitif dans Vercel (`conciergerie-des-deux-vallees.fr` ou sous-domaine), DNS, puis
    `NEXT_PUBLIC_SITE_URL` mis à jour et redéploiement **avant d'imprimer les cartes QR**.
