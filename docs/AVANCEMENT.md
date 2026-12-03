@@ -295,6 +295,9 @@ précédente (ordre imposé par Supabase), pas à la date réelle.
   (fermeture saisie jusqu'au 31 déc. 2027, à raccourcir). Horaires des marchés aux truffes mis à jour en base
   (Cuzance, Gramat + 10 janv. 2027, Lalbenque 13 h 30-15 h 30, Martel, Souillac) ; **pas reportés** dans
   `supabase/data/2026-11-marches-truffes.sql`. Toutes les adresses de la base sont rattachées à l'hôtel (`all: true`).
+- **Marchés aux truffes** passés en horaires réguliers le jour du marché, validés ; fermetures entre les dates
+  (Martel complété entre ses trois samedis). **Photo de couverture de l'hôtel** : façade prise sur
+  hostellerieducausse.com à la demande de Rémi, **accord du gérant à demander** (sinon la retirer).
 
 ## Prochaine étape
 
