@@ -69,7 +69,8 @@ const specSchema = z.object({
     .partialRecord(sectionType, z.object({ title_fr: text, title_en: text, body_fr: text, body_en: text, data: z.record(z.string(), z.unknown()).optional() }))
     .default({}),
   modules: z.array(z.string()).default([]),
-  places: z.object({ csv: z.array(z.string()).default([]), extra: z.array(placeRef).default([]) }),
+  // all : toute la base d'adresses (archivées exceptées), en plus des CSV et des adresses listées.
+  places: z.object({ all: z.boolean().default(false), csv: z.array(z.string()).default([]), extra: z.array(placeRef).default([]) }),
   favorites: z.array(placeRef).default([]),
 });
 
@@ -173,6 +174,7 @@ async function main() {
     if (place) selected.set(place.id, place);
     else missing.push(`${ref.name} (${ref.city})`);
   }
+  if (spec.places.all) for (const place of places) selected.set(place.id, place);
   const favorites = new Map(
     spec.favorites.flatMap((f) => {
       const place = byKey.get(placeKey(f.name, f.city));

@@ -1,5 +1,5 @@
 {
-  "$comment": "Logement de démo pour le rendez-vous du 3 décembre 2026. Informations publiques seulement (site hostellerieducausse.com). Le slug est écrit par scripts/create-property.ts à la première création : ne pas le changer.",
+  "$comment": "Logement de démo pour le rendez-vous du 3 décembre 2026. Informations publiques seulement (site hostellerieducausse.com, pages Hôtel, Restaurant et Contact, relevées le 3 déc. 2026). Le slug est écrit par scripts/create-property.ts à la première création : ne pas le changer.",
   "slug": "kpexqh3m-hostellerie-du-causse",
   "host": {
     "name": "Hostellerie du Causse",
@@ -22,15 +22,36 @@
     "status": "published"
   },
   "sections": {
+    "arrival": {
+      "data": {
+        "reception_fr": "Ouverte de 7 h à 22 h.",
+        "reception_en": "Open from 7 am to 10 pm.",
+        "parking_fr": "Parking privé de l'hôtel, avec bornes de recharge rapide pour véhicules électriques.",
+        "parking_en": "Private hotel car park, with fast charging points for electric vehicles."
+      }
+    },
+    "wifi": {
+      "body_fr": "Wi-Fi gratuit. Le nom du réseau et le mot de passe vous sont donnés à la réception.",
+      "body_en": "Free Wi-Fi. Reception will give you the network name and password."
+    },
     "house": {
-      "body_fr": "Hôtel 3 étoiles de 31 chambres, dont une adaptée aux personnes à mobilité réduite.\n\n- Un parc d'un hectare, au calme, en bordure du village\n- Un restaurant sur place\n- Une piscine ouverte de mi-mai à mi-septembre, selon la météo",
-      "body_en": "A 3-star hotel with 31 rooms, including one adapted for guests with reduced mobility.\n\n- A one-hectare park, quiet, on the edge of the village\n- A restaurant on site\n- A swimming pool open from mid-May to mid-September, weather permitting"
+      "body_fr": "Hôtel 3 étoiles de 31 chambres climatisées, dont une adaptée aux personnes à mobilité réduite, dans un parc d'un hectare en bordure du village.\n\n- Restaurant (une toque au Gault & Millau) : déjeuner de 12 h à 13 h 45, dîner de 19 h à 20 h 45\n- Bar de 10 h à 22 h 30\n- Piscine extérieure chauffée, de mi-mai à mi-septembre selon la météo\n- Dans les chambres : télévision, téléphone, coffre-fort, plateau de courtoisie, peignoir, sèche-cheveux, kit d'hygiène\n- Sur demande : lit bébé, planche à repasser",
+      "body_en": "A 3-star hotel with 31 air-conditioned rooms, including one adapted for guests with reduced mobility, in a one-hectare park on the edge of the village.\n\n- Restaurant (one toque in Gault & Millau): lunch 12 noon to 1.45 pm, dinner 7 pm to 8.45 pm\n- Bar from 10 am to 10.30 pm\n- Heated outdoor pool, mid-May to mid-September, weather permitting\n- In the rooms: TV, phone, safe, tea and coffee tray, bathrobe, hairdryer, toiletries\n- On request: baby cot, ironing board",
+      "data": {
+        "breakfast_fr": "Buffet de 7 h à 10 h, en salle ou en terrasse selon la saison, ou en chambre. 14,70 € par personne.",
+        "breakfast_en": "Buffet from 7 to 10 am, in the dining room or on the terrace depending on the season, or in your room. €14.70 per person."
+      }
+    },
+    "practical": {
+      "body_fr": "- Animaux acceptés sans supplément\n- Taxe de séjour : 1,44 €\n- Pour réserver une table au restaurant ou une chambre adaptée PMR : 05 65 10 60 60",
+      "body_en": "- Pets welcome at no extra charge\n- Tourist tax: €1.44\n- To book a table at the restaurant or an accessible room: +33 5 65 10 60 60"
     }
   },
   "modules": [
     "places"
   ],
   "places": {
+    "all": true,
     "csv": [
       "data/places/gramat.csv"
     ],
