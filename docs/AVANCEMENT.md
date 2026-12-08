@@ -298,6 +298,35 @@ précédente (ordre imposé par Supabase), pas à la date réelle.
 - **Marchés aux truffes** passés en horaires réguliers le jour du marché, validés ; fermetures entre les dates
   (Martel complété entre ses trois samedis). **Photo de couverture de l'hôtel** : façade prise sur
   hostellerieducausse.com à la demande de Rémi, **accord du gérant à demander** (sinon la retirer).
+  → Accord du gérant obtenu (8 déc.) pour toutes les photos de son site.
+
+## Hostellerie du Causse : contenu du livret papier (8 déc., voir `docs/BRIEF_HOSTELLERIE_CONTENU.md`)
+
+- **Blocs titrés génériques** dans toutes les sections (`guide_sections.data.blocks`, `src/lib/blocks.ts`, affichage
+  `section-blocks.tsx`) : titre, texte, tableau « libellé → valeur » (numéro cliquable possible), icône Lucide,
+  photo, lien (sans adresse = masqué : futur « Voir le menu »), liens vers des adresses du livret, repliable.
+  Éditeur dans l'admin (page d'une section ; tableaux saisis « Libellé | valeur | numéro »). Quand une section a des
+  blocs, ses photos passent après eux. Titre personnalisé possible pour toute section (« Titre (facultatif) »).
+- **Migrations `20261208000100` et `0200`** : type de section `commitments` (« Nos engagements », icône Leaf), créé
+  vide pour tous les logements (invisible tant qu'il est vide).
+- **Wi-Fi** : champ « Connexion » (portail : nom et numéro de chambre) ; pas de bouton Copier sans mot de passe.
+  **Urgences** : le 17 (police) ajouté à la liste commune.
+- **Script `create-property`** : blocs (adresses citées par nom, photo par adresse web envoyée en WebP), photos de
+  section par adresse web, fiches équipement (`equipment`, reconnues par leur nom).
+- **Contenu de l'hôtel** (livret papier ; le FR fait foi, EN corrigé) : mot d'accueil ; L'hôtel = petit-déjeuner,
+  tarifs (110/160/180 €, petit-déjeuner 15 €, taxe 1,44 € par personne et par nuit), restaurant (12 h-13 h 30,
+  19 h-20 h 30), piscine (mai-octobre, 9 h-22 h), blanchisserie, enfants, services + ; Contacts = urgence direction
+  06 08 83 92 38, appeler depuis la chambre et indicatifs (repliés) ; équipements Coffre-fort et Télévision (liste
+  repliée) ; section « Ensemble, préservons notre belle région ». GR 6 : 13,2 km, 3 h 30, difficulté moyenne.
+  Photos : site hostellerieducausse.com (accord du gérant). Gardé du site : réception 7 h-22 h, parking et bornes,
+  bar, animaux, équipements des chambres.
+- **Vérifié** sur 375 px en FR et EN (aucun texte français dans la version anglaise), hors connexion après une
+  visite (Edge sans fenêtre, site en ligne : accueil, L'hôtel, Contacts, Wi-Fi, Équipements, Engagements), gîte inchangé,
+  140 tests, construction de production.
+- **À voir avec le gérant** : chaîne XXL et son code retirés de la page ; doublons de la liste télé du livret papier
+  (29 deux fois, « 28 RMC Découverte » en plus du 24, « 29 Chérie 25 » non repris) ; 7 coups de cœur en plus des
+  7 proposés (Le Lion d'Or, Cité religieuse, Rocher des Aigles, Delicatessens, Marché de Gourdon, Jardins de
+  Marqueyssac, Aquarium du Périgord Noir), cochés hors script : à confirmer.
 
 ## Prochaine étape
 
