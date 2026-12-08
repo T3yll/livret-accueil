@@ -16,7 +16,7 @@ import { StayExperiences } from "@/components/guide/stay-experiences";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { getGuide } from "@/lib/guide";
-import { mediaUrl, visibleSectionTypes } from "@/lib/guide-view";
+import { mediaUrl, visibleSectionTypes, customSectionTitle } from "@/lib/guide-view";
 import { localized, localizedWithLang } from "@/lib/localized";
 import { guidePlaces } from "@/lib/places-view";
 import { RichText } from "@/lib/rich-text";
@@ -163,7 +163,7 @@ export default async function GuidePage({ params }: PageProps<"/[locale]/g/[slug
                     className="flex min-h-14 items-center gap-3 px-4 py-2 hover:bg-stone focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary"
                   >
                     <IconBadge icon={SECTION_ICONS[type]} />
-                    <span className="flex-1 font-semibold">{tSections(kindKey(type, property.kind))}</span>
+                    <span className="flex-1 font-semibold">{customSectionTitle(guide, type, locale) ?? tSections(kindKey(type, property.kind))}</span>
                     <ChevronRight size={20} className="text-muted" aria-hidden />
                   </Link>
                 </li>

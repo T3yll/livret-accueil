@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireAdmin } from "@/lib/auth";
 import { formValues, type FormState } from "@/lib/forms";
+import { blocksSchema } from "@/lib/blocks";
 import { parseMediaJson, sectionDataSchemas, type SectionType, PROVIDED_ITEMS } from "@/lib/sections";
 import type { Json } from "@/types/database";
 
@@ -65,12 +66,13 @@ export async function deleteEquipment(propertyId: string, sectionId: string) {
 // Champs du formulaire qui vont dans la colonne `data`, par type.
 const DATA_FIELDS: Record<SectionType, string[]> = {
   arrival: ["checkin_from", "checkin_until", "key_handover", "access_code", "parking_fr", "parking_en", "video_url", "reception_fr", "reception_en"],
-  wifi: ["no_wifi", "ssid", "password"],
+  wifi: ["no_wifi", "ssid", "password", "login_fr", "login_en"],
   house: ["breakfast_fr", "breakfast_en"],
   equipment: [],
   departure: ["checkout_time"],
   contacts: [],
   practical: [],
+  commitments: [],
   prepare: [
     ...PROVIDED_ITEMS.map((item) => `provided_${item}`),
     "coffee_maker_fr",
@@ -124,13 +126,26 @@ export async function saveSection(
 
   const media = parseMediaJson(values.media || "[]");
 
-  const data = Object.fromEntries(Object.entries(parsed).filter(([, v]) => v !== undefined && v !== false)) as Json;
+  // Blocs titrés : liste JSON du champ caché de l'éditeur, relue avec les mêmes règles que l'affichage.
+  let blocks: unknown = [];
+  try {
+    blocks = JSON.parse(values.blocks || "[]");
+  } catch {
+    return { values, error: "Blocs illisibles : rechargez la page.", fieldErrors: {} };
+  }
+  const cleanBlocks = blocksSchema.parse(blocks);
+  const data = Object.fromEntries(
+    Object.entries({ ...parsed, blocks: cleanBlocks.length > 0 ? cleanBlocks : undefined } as Record<string, unknown>).filter(
+      ([, v]) => v !== undefined && v !== false,
+    ),
+  ) as { [key: string]: Json };
 
   const { error } = await supabase
     .from("guide_sections")
     .update({
-      title_fr: type === "equipment" ? clean(values.title_fr) : null,
-      title_en: type === "equipment" ? clean(values.title_en) : null,
+      // Titre : obligatoire pour un équipement, facultatif ailleurs (remplace le titre par défaut).
+      title_fr: clean(values.title_fr),
+      title_en: clean(values.title_en),
       // Note vocale : seulement sur les fiches équipement.
       audio_path_fr: type === "equipment" ? clean(values.audio_path_fr) : null,
       audio_path_en: type === "equipment" ? clean(values.audio_path_en) : null,

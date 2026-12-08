@@ -196,7 +196,7 @@ describe("sections par défaut", () => {
       )
     ).rows.map((r) => r.type);
 
-  const expected = ["arrival", "wifi", "house", "departure", "contacts", "practical", "prepare"];
+  const expected = ["arrival", "wifi", "house", "departure", "contacts", "practical", "prepare", "commitments"];
 
   it("sont créées pour un nouveau logement", async () => {
     await db.exec(`insert into public.properties (host_id, name, slug)

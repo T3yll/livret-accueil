@@ -26,7 +26,8 @@
     "contacts": "Useful contacts",
     "practical": "Practical information",
     "prepare": "Prepare your stay",
-    "houseHotel": "The hotel"
+    "houseHotel": "The hotel",
+    "commitments": "Our commitments"
   },
   "Arrival": {
     "checkinFrom": "From {time}",
@@ -52,7 +53,8 @@
     "copied": "Password copied",
     "copyFailed": "Could not copy: please select the password",
     "noWifi": "There is no Wi-Fi in this accommodation.",
-    "noWifiHotel": "The hotel has no Wi-Fi."
+    "noWifiHotel": "The hotel has no Wi-Fi.",
+    "login": "How to connect"
   },
   "Departure": {
     "checkoutBefore": "Check-out before {time}"
@@ -67,7 +69,8 @@
     "european": "European emergency number",
     "deaf": "Emergency for deaf or hard-of-hearing people (text)",
     "pharmacy": "Out-of-hours pharmacy",
-    "hostHotel": "Reception"
+    "hostHotel": "Reception",
+    "police": "Police"
   },
   "Places": {
     "title": "Good places around you",

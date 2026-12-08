@@ -1,6 +1,7 @@
 import { z } from "zod";
 import type { Locale } from "@/i18n/routing";
 import { localized } from "@/lib/localized";
+import { blocksMissingTranslation, blocksSchema, visibleBlocks, type Block } from "@/lib/blocks";
 import type { Enums, Json } from "@/types/database";
 
 // Contenu structuré de chaque type de section (colonne guide_sections.data).
@@ -17,6 +18,7 @@ export const SECTION_TYPES = [
   "departure",
   "contacts",
   "practical",
+  "commitments",
   "prepare",
 ] as const satisfies readonly SectionType[];
 
@@ -48,8 +50,11 @@ export const PROVIDED_ITEMS = [
 export type ProvidedItem = (typeof PROVIDED_ITEMS)[number];
 const yesNo = z.enum(["yes", "no"]).optional().catch(undefined);
 
+// Toutes les sections peuvent porter des blocs titrés (voir src/lib/blocks.ts).
+const section = <T extends z.ZodRawShape>(shape: T) => z.object({ ...shape, blocks: blocksSchema });
+
 export const sectionDataSchemas = {
-  arrival: z.object({
+  arrival: section({
     checkin_from: time,
     checkin_until: time,
     key_handover: z.enum(KEY_HANDOVER).optional().catch(undefined),
@@ -61,22 +66,25 @@ export const sectionDataSchemas = {
     reception_fr: text,
     reception_en: text,
   }),
-  wifi: z.object({
+  wifi: section({
     no_wifi: z.boolean().optional().catch(undefined),
     ssid: text,
     password: text,
+    // Sans mot de passe : consigne de connexion (portail : nom et numéro de chambre…)
+    login_fr: text,
+    login_en: text,
   }),
-  house: z.object({
+  house: section({
     breakfast_fr: text,
     breakfast_en: text,
   }),
-  equipment: z.object({}),
-  departure: z.object({
+  equipment: section({}),
+  departure: section({
     checkout_time: time,
   }),
-  contacts: z.object({}),
-  practical: z.object({}),
-  prepare: z.object({
+  contacts: section({}),
+  practical: section({}),
+  prepare: section({
     provided_sheets: yesNo,
     provided_towels: yesNo,
     provided_coffee: yesNo,
@@ -100,9 +108,14 @@ export const sectionDataSchemas = {
     taxi_fr: text,
     taxi_en: text,
   }),
+  commitments: section({}),
 } satisfies Record<SectionType, z.ZodType>;
 
 export type SectionData<T extends SectionType> = z.infer<(typeof sectionDataSchemas)[T]>;
+
+export function sectionBlocks(section: { type: SectionType; data: Json }): Block[] {
+  return parseSectionData(section.type, section.data).blocks ?? [];
+}
 
 // Lecture tolérante : un champ mal formé est ignoré plutôt que de casser la page.
 export function parseSectionData<T extends SectionType>(type: T, data: Json): SectionData<T> {
@@ -146,6 +159,7 @@ export function hasMissingTranslation(section: SectionLike): boolean {
   const missing = (fr?: string | null, en?: string | null) => Boolean(fr?.trim()) && !en?.trim();
   if (missing(section.body_fr, section.body_en) || missing(section.title_fr, section.title_en)) return true;
   if (parseMedia(section.media).some((m) => missing(m.alt_fr, m.alt_en))) return true;
+  if (blocksMissingTranslation(sectionBlocks(section))) return true;
   if (section.type === "arrival") {
     const d = parseSectionData("arrival", section.data);
     return missing(d.parking_fr, d.parking_en);
@@ -162,6 +176,7 @@ export function hasMissingTranslation(section: SectionLike): boolean {
 export function isSectionEmpty(section: SectionLike, locale: Locale): boolean {
   if (!section.is_active) return true;
   if (localized(section, "body", locale)) return false;
+  if (visibleBlocks(sectionBlocks(section), locale).length > 0) return false;
   if (section.type === "equipment") return !localized(section, "title", locale) && parseMedia(section.media).length === 0;
   if (parseMedia(section.media).length > 0) return false;
 

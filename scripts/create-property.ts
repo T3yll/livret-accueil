@@ -10,7 +10,9 @@
 // sont protégées : une valeur absente du JSON n'efface rien, et une adresse déjà rattachée garde son
 // coup de cœur et son commentaire (seules les adresses listées dans « favorites » sont cochées).
 
+import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
+import sharp from "sharp";
 import { createClient } from "@supabase/supabase-js";
 import { z } from "zod";
 import { distanceKm } from "../src/lib/distance";
@@ -43,6 +45,18 @@ const db = createClient<Database>(url, serviceKey, { auth: { persistSession: fal
 // ---------- Fichier du prospect ----------
 const text = z.string().trim().min(1).optional();
 const sectionType = z.enum(Constants.public.Enums.section_type).exclude(["equipment"]);
+// Contenu d'une section. Dans data.blocks, un bloc peut citer des adresses par nom (« places ») et une
+// photo par adresse web (« photo_url ») : le script les traduit en identifiants et en fichiers envoyés.
+// Les photos de section (« media ») se donnent aussi par adresse web.
+const mediaSpec = z.object({ url: z.url(), alt_fr: text, alt_en: text });
+const sectionSpec = z.object({
+  title_fr: text,
+  title_en: text,
+  body_fr: text,
+  body_en: text,
+  data: z.record(z.string(), z.unknown()).optional(),
+  media: z.array(mediaSpec).optional(),
+});
 const placeRef = z.object({ name: z.string().min(1), city: z.string().min(1), comment_fr: text, comment_en: text });
 
 const specSchema = z.object({
@@ -65,9 +79,9 @@ const specSchema = z.object({
     cover_photo_alt_en: text,
     status: z.enum(Constants.public.Enums.property_status),
   }),
-  sections: z
-    .partialRecord(sectionType, z.object({ title_fr: text, title_en: text, body_fr: text, body_en: text, data: z.record(z.string(), z.unknown()).optional() }))
-    .default({}),
+  sections: z.partialRecord(sectionType, sectionSpec).default({}),
+  // Fiches équipement (plusieurs) : reconnues par leur nom français.
+  equipment: z.array(sectionSpec.extend({ title_fr: z.string().min(1) })).default([]),
   modules: z.array(z.string()).default([]),
   // all : toute la base d'adresses (archivées exceptées), en plus des CSV et des adresses listées.
   places: z.object({ all: z.boolean().default(false), csv: z.array(z.string()).default([]), extra: z.array(placeRef).default([]) }),
@@ -131,11 +145,61 @@ async function main() {
     }
   }
 
+  // ---------- Adresses de la base (pour les blocs qui en citent, puis pour la sélection) ----------
+  const { data: places, error: placesError } = await db.from("places").select("id, name, city, lat, lng").is("archived_at", null);
+  if (placesError) throw new Error(placesError.message);
+  const byKey = new Map(places.map((p) => [placeKey(p.name, p.city), p]));
+
+  // Photo donnée par adresse web → WebP 1600 px envoyé une fois (chemin tiré de l'adresse : relancer ne duplique rien).
+  async function photoFromUrl(url: string): Promise<string> {
+    const path = `properties/${propertyId}/content/${createHash("sha1").update(url).digest("hex").slice(0, 16)}.webp`;
+    if (dryRun) return path;
+    const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (livret-accueil)" } });
+    if (!res.ok) throw new Error(`Photo introuvable (${res.status}) : ${url}`);
+    const webp = await sharp(Buffer.from(await res.arrayBuffer())).rotate().resize({ width: 1600, withoutEnlargement: true }).webp({ quality: 80 }).toBuffer();
+    const { error } = await db.storage.from("media").upload(path, webp, { contentType: "image/webp", cacheControl: "31536000", upsert: true });
+    if (error) throw new Error(`Envoi de la photo impossible : ${error.message}`);
+    return path;
+  }
+
+  // Blocs : adresses citées par nom → identifiants ; photo_url → photo envoyée.
+  async function resolveData(data: Record<string, unknown> | undefined) {
+    if (!data || !Array.isArray(data.blocks)) return data;
+    const blocks = [];
+    for (const raw of data.blocks as Record<string, unknown>[]) {
+      const { places: refs, photo_url, photo_alt_fr, photo_alt_en, ...block } = raw as Record<string, unknown> & {
+        places?: { name: string; city: string }[];
+        photo_url?: string;
+        photo_alt_fr?: string;
+        photo_alt_en?: string;
+      };
+      if (refs) {
+        block.place_ids = refs.map((r) => {
+          const place = byKey.get(placeKey(r.name, r.city));
+          if (!place) throw new Error(`Adresse citée introuvable : ${r.name} (${r.city})`);
+          return place.id;
+        });
+      }
+      if (photo_url) block.photo = { path: await photoFromUrl(photo_url), alt_fr: photo_alt_fr, alt_en: photo_alt_en };
+      blocks.push(block);
+    }
+    return { ...data, blocks };
+  }
+
+  async function resolveMedia(media: z.infer<typeof mediaSpec>[] | undefined) {
+    if (!media) return undefined;
+    const out = [];
+    for (const m of media) out.push(defined({ path: await photoFromUrl(m.url), alt_fr: m.alt_fr, alt_en: m.alt_en }));
+    return out;
+  }
+
   // ---------- Sections (créées vides par la base à la création du logement) ----------
-  type SectionSpec = NonNullable<(typeof spec.sections)[keyof typeof spec.sections]>;
+  type SectionSpec = z.infer<typeof sectionSpec>;
   for (const [type, content] of Object.entries(spec.sections) as [Exclude<SectionType, "equipment">, SectionSpec][]) {
     const fields = defined({ title_fr: content.title_fr, title_en: content.title_en, body_fr: content.body_fr, body_en: content.body_en });
-    log(`Section ${type} : ${[...Object.keys(fields), ...Object.keys(content.data ?? {})].join(", ")}`);
+    log(`Section ${type} : ${[...Object.keys(fields), ...Object.keys(content.data ?? {}), ...(content.media ? ["photos"] : [])].join(", ")}`);
+    const resolved = await resolveData(content.data);
+    const media = await resolveMedia(content.media);
     if (dryRun || !propertyId) continue;
     const { data: section, error } = await db
       .from("guide_sections")
@@ -145,8 +209,37 @@ async function main() {
       .maybeSingle();
     if (error || !section) throw new Error(`Section ${type} introuvable : ${error?.message ?? "absente"}`);
     // Données propres au type : fusionnées avec l'existant, puis validées comme dans l'admin.
-    const data = sectionDataSchemas[type].parse({ ...(section.data as object), ...(content.data ?? {}) });
-    await check(db.from("guide_sections").update({ ...fields, data }).eq("id", section.id));
+    const data = sectionDataSchemas[type].parse({ ...(section.data as object), ...(resolved ?? {}) });
+    await check(db.from("guide_sections").update({ ...fields, data, ...(media ? { media } : {}) }).eq("id", section.id));
+  }
+
+  // ---------- Fiches équipement (mises à jour par leur nom, sinon créées à la suite) ----------
+  for (const item of spec.equipment) {
+    const fields = defined({ title_fr: item.title_fr, title_en: item.title_en, body_fr: item.body_fr, body_en: item.body_en });
+    const resolved = await resolveData(item.data);
+    const media = await resolveMedia(item.media);
+    if (dryRun || !propertyId) {
+      log(`Équipement « ${item.title_fr} »`);
+      continue;
+    }
+    const { data: existing } = await db
+      .from("guide_sections")
+      .select("id, position")
+      .eq("property_id", propertyId)
+      .eq("type", "equipment")
+      .eq("title_fr", item.title_fr)
+      .maybeSingle();
+    const data = sectionDataSchemas.equipment.parse(resolved ?? {});
+    if (existing) {
+      log(`Équipement « ${item.title_fr} » : mis à jour`);
+      await check(db.from("guide_sections").update({ ...fields, data, ...(media ? { media } : {}) }).eq("id", existing.id));
+    } else {
+      const { count } = await db.from("guide_sections").select("id", { count: "exact", head: true }).eq("property_id", propertyId);
+      log(`Équipement « ${item.title_fr} » : créé`);
+      await check(
+        db.from("guide_sections").insert({ property_id: propertyId, type: "equipment", position: count ?? 0, ...fields, data, media: media ?? [] }),
+      );
+    }
   }
 
   // ---------- Modules ----------
@@ -163,10 +256,6 @@ async function main() {
     ...spec.places.extra,
     ...spec.favorites,
   ];
-  const { data: places, error: placesError } = await db.from("places").select("id, name, city, lat, lng").is("archived_at", null);
-  if (placesError) throw new Error(placesError.message);
-  const byKey = new Map(places.map((p) => [placeKey(p.name, p.city), p]));
-
   const missing: string[] = [];
   const selected = new Map<string, (typeof places)[number]>();
   for (const ref of wanted) {

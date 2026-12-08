@@ -1,11 +1,11 @@
 {
-  "$comment": "Logement de démo pour le rendez-vous du 3 décembre 2026. Informations publiques seulement (site hostellerieducausse.com, pages Hôtel, Restaurant et Contact, relevées le 3 déc. 2026). Le slug est écrit par scripts/create-property.ts à la première création : ne pas le changer.",
+  "$comment": "Livret de l'Hostellerie du Causse (client depuis le 8 déc. 2026). Source : livret papier du gérant (docs/sources/hostellerie-du-causse-livret-papier.txt) ; compléments du site hostellerieducausse.com (réception, parking, bar, animaux, équipements des chambres). Photos : site de l'hôtel, utilisation autorisée par le gérant (accord confirmé par Rémi le 8 déc. 2026). Le slug est écrit par scripts/create-property.ts à la première création : ne pas le changer.",
   "slug": "kpexqh3m-hostellerie-du-causse",
   "host": {
     "name": "Hostellerie du Causse",
     "phone": "05 65 10 60 60",
     "email": "contact@hostellerieducausse.com",
-    "notes": "Prospect : rendez-vous le jeudi 3 décembre 2026 à 15 h. Questionnaire rempli."
+    "notes": "Client : mois d'essai puis un an, validés en décembre 2026. Photos du guide : site hostellerieducausse.com, utilisation autorisée par le gérant (accord confirmé par Rémi le 8 déc. 2026)."
   },
   "property": {
     "name": "Hostellerie du Causse",
@@ -17,8 +17,8 @@
     "lng": 1.7117133,
     "contact_phone": "05 65 10 60 60",
     "contact_email": "contact@hostellerieducausse.com",
-    "welcome_fr": "Bienvenue à l'Hostellerie du Causse ! L'hôtel vous accueille en bordure de Gramat, dans un parc d'un hectare, au calme et loin des grands axes.\n\nCe livret rassemble les informations utiles pour votre séjour et une sélection de bonnes adresses autour de Gramat, de Rocamadour à Padirac. Pour toute question, la réception est à votre disposition.",
-    "welcome_en": "Welcome to the Hostellerie du Causse! The hotel stands on the edge of Gramat, in a one-hectare park, quiet and away from the main roads.\n\nThis guide gathers useful information for your stay and a selection of good places around Gramat, from Rocamadour to Padirac. If you have any questions, reception is here to help.",
+    "welcome_fr": "Chère Cliente, Cher Client,\n\nNous espérons que ce livret vous sera agréable et utile tout au long de votre séjour.\n\nN'hésitez pas à nous solliciter pour toute demande d'information ou d'assistance. Nous serons ravis de vous guider et de contribuer à rendre votre séjour aussi agréable que possible.\n\nNous vous souhaitons une excellente expérience à l'Hostellerie du Causse !\n\nToute l'équipe vous souhaite la bienvenue.",
+    "welcome_en": "Dear Guest,\n\nWe hope you find this booklet both useful and enjoyable throughout your stay.\n\nPlease do not hesitate to contact us if you need any information or assistance. We will be delighted to help you and do everything we can to make your stay as pleasant as possible.\n\nWe wish you a wonderful stay at the Hostellerie du Causse!\n\nThe whole team wishes you a warm welcome.",
     "status": "published"
   },
   "sections": {
@@ -31,20 +31,326 @@
       }
     },
     "wifi": {
-      "body_fr": "Wi-Fi gratuit. Le nom du réseau et le mot de passe vous sont donnés à la réception.",
-      "body_en": "Free Wi-Fi. Reception will give you the network name and password."
+      "body_fr": "Wi-Fi gratuit.",
+      "body_en": "Free Wi-Fi.",
+      "data": {
+        "ssid": "Hotel-du-Causse",
+        "login_fr": "Connectez-vous au réseau, puis saisissez votre nom et votre numéro de chambre sur la page de connexion.",
+        "login_en": "Connect to the network, then enter your name and room number on the login page."
+      }
     },
     "house": {
-      "body_fr": "Hôtel 3 étoiles de 31 chambres climatisées, dont une adaptée aux personnes à mobilité réduite, dans un parc d'un hectare en bordure du village.\n\n- Restaurant (une toque au Gault & Millau) : déjeuner de 12 h à 13 h 45, dîner de 19 h à 20 h 45\n- Bar de 10 h à 22 h 30\n- Piscine extérieure chauffée, de mi-mai à mi-septembre selon la météo\n- Dans les chambres : télévision, téléphone, coffre-fort, plateau de courtoisie, peignoir, sèche-cheveux, kit d'hygiène\n- Sur demande : lit bébé, planche à repasser",
-      "body_en": "A 3-star hotel with 31 air-conditioned rooms, including one adapted for guests with reduced mobility, in a one-hectare park on the edge of the village.\n\n- Restaurant (one toque in Gault & Millau): lunch 12 noon to 1.45 pm, dinner 7 pm to 8.45 pm\n- Bar from 10 am to 10.30 pm\n- Heated outdoor pool, mid-May to mid-September, weather permitting\n- In the rooms: TV, phone, safe, tea and coffee tray, bathrobe, hairdryer, toiletries\n- On request: baby cot, ironing board",
+      "body_fr": "Hôtel 3 étoiles de 31 chambres climatisées, dont une adaptée aux personnes à mobilité réduite, dans un parc d'un hectare en bordure du village.\n\n- Bar de 10 h à 22 h 30\n- Dans les chambres : télévision, téléphone, coffre-fort, plateau de courtoisie, peignoir, sèche-cheveux, kit d'hygiène",
+      "body_en": "A 3-star hotel with 31 air-conditioned rooms, including one adapted for guests with reduced mobility, in a one-hectare park on the edge of the village.\n\n- Bar from 10 am to 10.30 pm\n- In the rooms: TV, phone, safe, tea and coffee tray, bathrobe, hairdryer, toiletries",
+      "media": [
+        {
+          "url": "https://www.hostellerieducausse.com/wp-content/uploads/2021/03/hostellerie-du-causse-chambre-slider.jpg",
+          "alt_fr": "Une chambre de l'hôtel",
+          "alt_en": "A hotel room"
+        },
+        {
+          "url": "https://www.hostellerieducausse.com/wp-content/uploads/2021/03/hostellerie-du-causse-chambre-2-slider.jpg",
+          "alt_fr": "Une chambre double",
+          "alt_en": "A double room"
+        },
+        {
+          "url": "https://www.hostellerieducausse.com/wp-content/uploads/2021/03/hostellerie-du-causse-chambre-familiale-slider-e1714143161812.jpg",
+          "alt_fr": "La chambre familiale",
+          "alt_en": "The family room"
+        }
+      ],
       "data": {
-        "breakfast_fr": "Buffet de 7 h à 10 h, en salle ou en terrasse selon la saison, ou en chambre. 14,70 € par personne.",
-        "breakfast_en": "Buffet from 7 to 10 am, in the dining room or on the terrace depending on the season, or in your room. €14.70 per person."
+        "breakfast_fr": "Servi de 7 h à 10 h en salle, sous forme de buffet, ou en chambre (service gratuit). Pour un départ tôt, possibilité de plateau ; pour un réveil tardif, service au bar jusqu'à midi.",
+        "breakfast_en": "Breakfast is served from 7:00 am to 10:00 am in the dining room as a buffet, or in your room (complimentary service). For early departures, a breakfast tray can be arranged. For late risers, breakfast is available at the bar until noon.",
+        "blocks": [
+          {
+            "title_fr": "Nos tarifs",
+            "title_en": "Our rates",
+            "icon": "euro",
+            "rows": [
+              {
+                "label_fr": "Chambre 1 personne",
+                "label_en": "Single room",
+                "value_fr": "110 €",
+                "value_en": "€110"
+              },
+              {
+                "label_fr": "Chambre 2 personnes",
+                "label_en": "Double room",
+                "value_fr": "160 €",
+                "value_en": "€160"
+              },
+              {
+                "label_fr": "Chambre familiale",
+                "label_en": "Family room",
+                "value_fr": "180 €",
+                "value_en": "€180"
+              },
+              {
+                "label_fr": "Petit-déjeuner buffet",
+                "label_en": "Buffet breakfast",
+                "value_fr": "15 €",
+                "value_en": "€15"
+              },
+              {
+                "label_fr": "Taxe de séjour",
+                "label_en": "Tourist tax",
+                "value_fr": "1,44 € par personne et par nuit",
+                "value_en": "€1.44 per person per night"
+              }
+            ]
+          },
+          {
+            "title_fr": "Restaurant",
+            "title_en": "Restaurant",
+            "icon": "utensils",
+            "body_fr": "Restaurant classé une toque au Gault & Millau.\n\nDéjeuner de 12 h à 13 h 30, dîner de 19 h à 20 h 30. Sur simple demande, un plateau peut vous être servi en chambre (service gratuit).",
+            "body_en": "Restaurant awarded one toque by Gault & Millau.\n\nLunch from 12:00 to 1:30 pm, dinner from 7:00 to 8:30 pm. Upon request, a meal tray can be served in your room, free of charge.",
+            "photo_url": "https://www.hostellerieducausse.com/wp-content/uploads/2021/03/hostellerie-du-causse-restaurant-slider.jpg",
+            "photo_alt_fr": "La salle du restaurant",
+            "photo_alt_en": "The restaurant dining room",
+            "link": {
+              "label_fr": "Voir le menu",
+              "label_en": "See the menu"
+            }
+          },
+          {
+            "title_fr": "Piscine",
+            "title_en": "Swimming pool",
+            "icon": "waves",
+            "body_fr": "Piscine extérieure chauffée, ouverte tous les jours de mai à octobre, de 9 h à 22 h.\n\nDes serviettes de bain sont à votre disposition gracieusement à la réception ; merci de ne pas utiliser le linge de salle de bain.",
+            "body_en": "Heated outdoor pool, open daily from May to October, 9:00 am to 10:00 pm.\n\nPool towels are available free of charge at reception; please do not use the bathroom towels.",
+            "photo_url": "https://www.hostellerieducausse.com/wp-content/uploads/2021/03/hostellerie-du-causse-piscine.jpg",
+            "photo_alt_fr": "La piscine de l'hôtel",
+            "photo_alt_en": "The hotel swimming pool"
+          },
+          {
+            "title_fr": "Blanchisserie",
+            "title_en": "Laundry",
+            "icon": "shirt",
+            "body_fr": "Service payant. Déposez vos vêtements à la réception avant 17 h ; ils vous sont rendus au plus tôt le lendemain dans la journée.\n\n- Lavage et séchage : 5 € par machine\n- Repassage : 10 € par machine\n\nTable et fer à repasser sur simple demande.",
+            "body_en": "Paid service. Leave your clothes at reception before 5:00 pm; they will be returned to you the following day at the earliest.\n\n- Washing and drying: €5 per load\n- Ironing: €10 per load\n\nAn iron and ironing board are available on request."
+          },
+          {
+            "title_fr": "Enfants",
+            "title_en": "Children",
+            "icon": "baby",
+            "body_fr": "À votre disposition : chauffe-biberon, lit bébé, table à langer, chaise haute, rehausseur.\n\nN'hésitez pas à demander que l'on réchauffe biberons et repas.",
+            "body_en": "Available on request: bottle warmer, baby cot, changing table, high chair and booster seat.\n\nWe will gladly warm up bottles and meals for you."
+          },
+          {
+            "title_fr": "Services +",
+            "title_en": "Services +",
+            "icon": "sparkles",
+            "body_fr": "Pour les petits oublis, différents kits sont disponibles gratuitement à la réception :\n- Kit rasage\n- Kit dentaire\n- Kit couture\n- Kit cirage\n- Protections féminines\n\nDu linge de toilette supplémentaire est disponible sur simple demande auprès de la réception.\n\nUn service de réveil est disponible sur demande auprès de la réception.",
+            "body_en": "For those little things you may have forgotten, various complimentary kits are available at reception upon request:\n- Shaving kit\n- Dental kit\n- Sewing kit\n- Shoe-shine kit\n- Feminine hygiene products\n\nAdditional towels are available upon request at reception.\n\nA wake-up call service is also available upon request at reception."
+          }
+        ]
       }
     },
     "practical": {
-      "body_fr": "- Animaux acceptés sans supplément\n- Taxe de séjour : 1,44 €\n- Pour réserver une table au restaurant ou une chambre adaptée PMR : 05 65 10 60 60",
-      "body_en": "- Pets welcome at no extra charge\n- Tourist tax: €1.44\n- To book a table at the restaurant or an accessible room: +33 5 65 10 60 60"
+      "body_fr": "- Animaux acceptés sans supplément\n- Pour réserver une table au restaurant ou une chambre adaptée PMR : 05 65 10 60 60",
+      "body_en": "- Pets welcome at no extra charge\n- To book a table at the restaurant or an accessible room: +33 5 65 10 60 60"
+    },
+    "contacts": {
+      "data": {
+        "blocks": [
+          {
+            "title_fr": "Urgence",
+            "title_en": "Emergency",
+            "icon": "phone",
+            "rows": [
+              {
+                "label_fr": "Direction, en cas d'urgence",
+                "label_en": "Management, in an emergency",
+                "value_fr": "06 08 83 92 38",
+                "value_en": "+33 6 08 83 92 38",
+                "tel": "+33608839238"
+              }
+            ]
+          },
+          {
+            "title_fr": "Appeler depuis la chambre",
+            "title_en": "Calling from your room",
+            "icon": "phone",
+            "collapsible": true,
+            "rows": [
+              {
+                "label_fr": "Réception, jour et nuit",
+                "label_en": "Reception, day and night",
+                "value_fr": "9",
+                "value_en": "9"
+              },
+              {
+                "label_fr": "Ligne extérieure",
+                "label_en": "Outside line",
+                "value_fr": "0 + numéro",
+                "value_en": "0 + number"
+              },
+              {
+                "label_fr": "De chambre à chambre (ex. : 1 = 101, 10 = 110)",
+                "label_en": "Room to room (e.g. 1 = 101, 10 = 110)",
+                "value_fr": "1 + n° de chambre",
+                "value_en": "1 + room number"
+              },
+              {
+                "label_fr": "International",
+                "label_en": "International",
+                "value_fr": "0, puis 00 + indicatif + numéro",
+                "value_en": "0, then 00 + country code + number"
+              }
+            ]
+          },
+          {
+            "title_fr": "Indicatifs des pays",
+            "title_en": "Country codes",
+            "icon": "phone",
+            "collapsible": true,
+            "rows": [
+              {
+                "label_fr": "Allemagne",
+                "label_en": "Germany",
+                "value_fr": "49",
+                "value_en": "49"
+              },
+              {
+                "label_fr": "Australie",
+                "label_en": "Australia",
+                "value_fr": "61",
+                "value_en": "61"
+              },
+              {
+                "label_fr": "Belgique",
+                "label_en": "Belgium",
+                "value_fr": "32",
+                "value_en": "32"
+              },
+              {
+                "label_fr": "Chine",
+                "label_en": "China",
+                "value_fr": "86",
+                "value_en": "86"
+              },
+              {
+                "label_fr": "Espagne",
+                "label_en": "Spain",
+                "value_fr": "34",
+                "value_en": "34"
+              },
+              {
+                "label_fr": "États-Unis",
+                "label_en": "United States",
+                "value_fr": "1",
+                "value_en": "1"
+              },
+              {
+                "label_fr": "Italie",
+                "label_en": "Italy",
+                "value_fr": "39",
+                "value_en": "39"
+              },
+              {
+                "label_fr": "Japon",
+                "label_en": "Japan",
+                "value_fr": "81",
+                "value_en": "81"
+              },
+              {
+                "label_fr": "Maroc",
+                "label_en": "Morocco",
+                "value_fr": "212",
+                "value_en": "212"
+              },
+              {
+                "label_fr": "Pays-Bas",
+                "label_en": "Netherlands",
+                "value_fr": "31",
+                "value_en": "31"
+              },
+              {
+                "label_fr": "Portugal",
+                "label_en": "Portugal",
+                "value_fr": "351",
+                "value_en": "351"
+              },
+              {
+                "label_fr": "Royaume-Uni",
+                "label_en": "United Kingdom",
+                "value_fr": "44",
+                "value_en": "44"
+              },
+              {
+                "label_fr": "Suisse",
+                "label_en": "Switzerland",
+                "value_fr": "41",
+                "value_en": "41"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "commitments": {
+      "title_fr": "Ensemble, préservons notre belle région",
+      "title_en": "Together, let's preserve our beautiful region",
+      "body_fr": "Nos engagements pour un tourisme plus responsable.\n\nÀ l'Hostellerie du Causse, nous avons à cœur de vous accueillir dans les meilleures conditions tout en préservant notre environnement et notre belle région du Lot.\n\nAu quotidien, nous essayons d'adopter des gestes simples et responsables. Votre participation, même modeste, contribue à cette démarche.",
+      "body_en": "Our commitment to more responsible tourism.\n\nAt the Hostellerie du Causse, we are committed to making your stay as pleasant as possible while helping to preserve our environment and our beautiful region of the Lot.\n\nEvery day, we try to adopt simple and responsible habits. Your participation, however small, helps us in this effort.",
+      "data": {
+        "blocks": [
+          {
+            "title_fr": "Préservons l'eau",
+            "title_en": "Let's save water",
+            "icon": "droplet",
+            "body_fr": "- Préférez une douche à un bain.\n- Pensez à fermer le robinet pendant le brossage des dents.\n- Signalez-nous toute fuite d'eau constatée.\n- Pour limiter les lavages inutiles, vous pouvez réutiliser vos serviettes de toilette. Une serviette déposée au sol signifie que vous souhaitez son remplacement.",
+            "body_en": "- Choose a shower rather than a bath.\n- Remember to turn off the tap while brushing your teeth.\n- Please let us know if you notice any water leaks.\n- To avoid unnecessary washing, you are welcome to reuse your towels. If you wish them to be replaced, simply leave them on the floor."
+          },
+          {
+            "title_fr": "Économisons l'énergie",
+            "title_en": "Let's save energy",
+            "icon": "lightbulb",
+            "body_fr": "- Pensez à éteindre les lumières en quittant votre chambre.\n- Éteignez la climatisation ou le chauffage lorsque vous vous absentez.\n- Gardons la fraîcheur ou la chaleur à l'intérieur en maintenant les fenêtres fermées lorsque les équipements fonctionnent.",
+            "body_en": "- Please remember to switch off the lights when leaving your room.\n- Turn off the air conditioning or heating when you go out.\n- Keep the windows closed when the heating or air conditioning is running, to maintain a comfortable temperature indoors."
+          },
+          {
+            "title_fr": "Réduisons et trions nos déchets",
+            "title_en": "Let's reduce and sort our waste",
+            "icon": "recycle",
+            "body_fr": "- Évitons le gaspillage et les emballages inutiles.\n- Utilisons les équipements de tri mis à votre disposition.\n- Privilégions les objets réutilisables lorsque cela est possible.",
+            "body_en": "- Avoid unnecessary waste and packaging.\n- Please use the recycling facilities provided.\n- Choose reusable items whenever possible."
+          },
+          {
+            "title_fr": "Privilégions les produits locaux",
+            "title_en": "Let's support local producers",
+            "icon": "carrot",
+            "body_fr": "Nous accordons une attention particulière à la provenance et à la qualité des produits proposés dans notre établissement.\n\nNous privilégions autant que possible les producteurs locaux, les circuits courts et les produits français, afin de contribuer à la valorisation de notre territoire.",
+            "body_en": "We pay particular attention to the origin and quality of the products offered in our establishment.\n\nWhenever possible, we favour local producers, short supply chains and French products, helping to support and promote our local region."
+          },
+          {
+            "title_fr": "Découvrons le Lot autrement",
+            "title_en": "Discover the Lot in a different way",
+            "icon": "footprints",
+            "body_fr": "Notre région se découvre aussi en prenant son temps !\n\n- Profitez des balades et sentiers accessibles à pied depuis l'hôtel : le GR 6 relie Gramat à Rocamadour par le Moulin du Saut et les gorges de l'Alzou (environ 13,2 km, environ 3 h 30, difficulté modérée).\n- Découvrez les possibilités de déplacement à vélo et à vélo électrique à proximité : GT-LOC, location de vélos électriques, 06 74 71 96 89.\n- Pensez aux transports en commun pour certaines excursions : ligne 876 Figeac – Gramat – Rocamadour – Padirac, arrêt conseillé à Gramat : Bourg. Service estival : tous les jours en juillet et août, week-ends de juin et septembre.\n- Privilégiez le covoiturage lorsque cela est possible.",
+            "body_en": "Our beautiful region can also be explored at a slower pace!\n\n- Enjoy walks and hiking trails accessible on foot from the hotel: the GR 6 links Gramat to Rocamadour via the Moulin du Saut and the Alzou Gorges (approximately 13.2 km, approximately 3 hours 30 minutes, moderate difficulty).\n- Discover cycling and electric bike options nearby: GT-LOC, electric bike rental, +33 6 74 71 96 89.\n- Consider public transport for some excursions: bus route 876 Figeac – Gramat – Rocamadour – Padirac, recommended stop in Gramat: Bourg. Summer service: daily in July and August, weekends in June and September.\n- Consider car sharing whenever possible.",
+            "places": [
+              {
+                "name": "Randonnée de Gramat à Rocamadour par l'Alzou",
+                "city": "Gramat"
+              },
+              {
+                "name": "GT-LOC, location de vélos électriques",
+                "city": "Gramat"
+              }
+            ]
+          },
+          {
+            "title_fr": "Merci pour votre participation !",
+            "title_en": "Thank you for your cooperation!",
+            "icon": "leaf",
+            "body_fr": "Chaque petit geste compte. Ensemble, contribuons à préserver les paysages, les richesses naturelles et le patrimoine de notre beau territoire.\n\nToute l'équipe de l'Hostellerie du Causse vous souhaite un agréable séjour !",
+            "body_en": "Every little gesture counts. Together, we can help preserve the landscapes, natural treasures and heritage of our beautiful region.\n\nThe whole team at the Hostellerie du Causse wishes you a wonderful stay!"
+          }
+        ]
+      }
     }
   },
   "modules": [
@@ -90,6 +396,204 @@
     {
       "name": "Grottes de Lacave",
       "city": "Lacave"
+    }
+  ],
+  "equipment": [
+    {
+      "title_fr": "Coffre-fort",
+      "title_en": "Safe",
+      "body_fr": "Le coffre-fort doit être ouvert à votre arrivée. Dans le cas contraire, veuillez contacter la réception.\n\nPour le fermer :\n- Maintenez la porte fermée.\n- Entrez un code personnel de votre choix (4 à 8 chiffres).\n- Appuyez sur la touche L : votre code est mémorisé.\n\nPour l'ouvrir : entrez votre code personnel.\n\nImportant : à la fin de votre séjour, veuillez laisser la porte ouverte.",
+      "body_en": "The safe must be open when you arrive. Otherwise, please contact reception.\n\nTo close it:\n- Keep the door closed.\n- Enter a personal code of your choice (4 to 8 digits).\n- Press the L key: your code is stored.\n\nTo open it: enter your personal code.\n\nImportant: at the end of your stay, please leave the door open."
+    },
+    {
+      "title_fr": "Télévision",
+      "title_en": "Television",
+      "data": {
+        "blocks": [
+          {
+            "title_fr": "Liste des chaînes",
+            "title_en": "Channel list",
+            "icon": "tv",
+            "collapsible": true,
+            "rows": [
+              {
+                "label_fr": "1",
+                "label_en": "1",
+                "value_fr": "TF1",
+                "value_en": "TF1"
+              },
+              {
+                "label_fr": "2",
+                "label_en": "2",
+                "value_fr": "France 2",
+                "value_en": "France 2"
+              },
+              {
+                "label_fr": "3",
+                "label_en": "3",
+                "value_fr": "France 3",
+                "value_en": "France 3"
+              },
+              {
+                "label_fr": "4",
+                "label_en": "4",
+                "value_fr": "Canal+ (en clair)",
+                "value_en": "Canal+ (free-to-air)"
+              },
+              {
+                "label_fr": "5",
+                "label_en": "5",
+                "value_fr": "France 5",
+                "value_en": "France 5"
+              },
+              {
+                "label_fr": "6",
+                "label_en": "6",
+                "value_fr": "M6",
+                "value_en": "M6"
+              },
+              {
+                "label_fr": "7",
+                "label_en": "7",
+                "value_fr": "Arte",
+                "value_en": "Arte"
+              },
+              {
+                "label_fr": "8",
+                "label_en": "8",
+                "value_fr": "LCP",
+                "value_en": "LCP"
+              },
+              {
+                "label_fr": "9",
+                "label_en": "9",
+                "value_fr": "W9",
+                "value_en": "W9"
+              },
+              {
+                "label_fr": "10",
+                "label_en": "10",
+                "value_fr": "TMC",
+                "value_en": "TMC"
+              },
+              {
+                "label_fr": "11",
+                "label_en": "11",
+                "value_fr": "TFX",
+                "value_en": "TFX"
+              },
+              {
+                "label_fr": "12",
+                "label_en": "12",
+                "value_fr": "Gulli",
+                "value_en": "Gulli"
+              },
+              {
+                "label_fr": "13",
+                "label_en": "13",
+                "value_fr": "BFM TV",
+                "value_en": "BFM TV"
+              },
+              {
+                "label_fr": "14",
+                "label_en": "14",
+                "value_fr": "CNews",
+                "value_en": "CNews"
+              },
+              {
+                "label_fr": "15",
+                "label_en": "15",
+                "value_fr": "LCI",
+                "value_en": "LCI"
+              },
+              {
+                "label_fr": "16",
+                "label_en": "16",
+                "value_fr": "France Info",
+                "value_en": "France Info"
+              },
+              {
+                "label_fr": "17",
+                "label_en": "17",
+                "value_fr": "CStar",
+                "value_en": "CStar"
+              },
+              {
+                "label_fr": "18",
+                "label_en": "18",
+                "value_fr": "T18",
+                "value_en": "T18"
+              },
+              {
+                "label_fr": "19",
+                "label_en": "19",
+                "value_fr": "Novo19",
+                "value_en": "Novo19"
+              },
+              {
+                "label_fr": "20",
+                "label_en": "20",
+                "value_fr": "TF1 Séries Films",
+                "value_en": "TF1 Séries Films"
+              },
+              {
+                "label_fr": "21",
+                "label_en": "21",
+                "value_fr": "L'Équipe",
+                "value_en": "L'Équipe"
+              },
+              {
+                "label_fr": "22",
+                "label_en": "22",
+                "value_fr": "6ter",
+                "value_en": "6ter"
+              },
+              {
+                "label_fr": "23",
+                "label_en": "23",
+                "value_fr": "RMC Story",
+                "value_en": "RMC Story"
+              },
+              {
+                "label_fr": "24",
+                "label_en": "24",
+                "value_fr": "RMC Découverte",
+                "value_en": "RMC Découverte"
+              },
+              {
+                "label_fr": "25",
+                "label_en": "25",
+                "value_fr": "RMC Life",
+                "value_en": "RMC Life"
+              },
+              {
+                "label_fr": "29",
+                "label_en": "29",
+                "value_fr": "Ciné+ Premier",
+                "value_en": "Ciné+ Premier"
+              },
+              {
+                "label_fr": "30",
+                "label_en": "30",
+                "value_fr": "Ciné+ Émotion",
+                "value_en": "Ciné+ Émotion"
+              },
+              {
+                "label_fr": "31-32",
+                "label_en": "31-32",
+                "value_fr": "Eurosport",
+                "value_en": "Eurosport"
+              },
+              {
+                "label_fr": "800 à 806",
+                "label_en": "800 à 806",
+                "value_fr": "Chaînes étrangères (anglais, allemand, espagnol)",
+                "value_en": "Foreign channels (English, German, Spanish)"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

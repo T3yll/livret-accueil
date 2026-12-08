@@ -26,7 +26,8 @@
     "contacts": "Contacts utiles",
     "practical": "Infos pratiques",
     "prepare": "Préparer mon séjour",
-    "houseHotel": "L'hôtel"
+    "houseHotel": "L'hôtel",
+    "commitments": "Nos engagements"
   },
   "Arrival": {
     "checkinFrom": "À partir de {time}",
@@ -52,7 +53,8 @@
     "copied": "Mot de passe copié",
     "copyFailed": "Copie impossible : sélectionnez le mot de passe",
     "noWifi": "Ce logement n'a pas de Wi-Fi.",
-    "noWifiHotel": "L'hôtel n'a pas de Wi-Fi."
+    "noWifiHotel": "L'hôtel n'a pas de Wi-Fi.",
+    "login": "Connexion"
   },
   "Departure": {
     "checkoutBefore": "Départ avant {time}"
@@ -67,7 +69,8 @@
     "european": "Numéro d'urgence européen",
     "deaf": "Urgences pour personnes sourdes ou malentendantes (SMS)",
     "pharmacy": "Pharmacie de garde",
-    "hostHotel": "La réception"
+    "hostHotel": "La réception",
+    "police": "Police"
   },
   "Places": {
     "title": "Bonnes adresses autour de vous",

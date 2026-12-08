@@ -21,6 +21,8 @@ import {
 } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { kindKey } from "@/lib/property-kind";
+import { SectionBlocks } from "./section-blocks";
+import { visibleBlocks } from "@/lib/blocks";
 import type { Locale } from "@/i18n/routing";
 import type { Guide } from "@/lib/guide";
 import { formatDistance } from "@/lib/distance";
@@ -29,7 +31,7 @@ import type { PlaceWithDistance } from "@/lib/places-view";
 import { localized, localizedWithLang } from "@/lib/localized";
 import { RichText } from "@/lib/rich-text";
 import { mediaUrl } from "@/lib/guide-view";
-import { parseMedia, parseSectionData, PROVIDED_ITEMS, type ProvidedItem } from "@/lib/sections";
+import { parseMedia, parseSectionData, sectionBlocks, PROVIDED_ITEMS, type ProvidedItem } from "@/lib/sections";
 import { AudioPlayer } from "./audio-player";
 import { CopyButton } from "./copy-button";
 import { Directions } from "./directions";
@@ -50,8 +52,24 @@ function Body({ section, locale }: { section: GuideSection; locale: Locale }) {
   return body ? <RichText text={body.text} lang={body.lang} /> : null;
 }
 
-export async function SectionContent({ section, property, locale, nearby = [] }: Props) {
-  const photos = <Photos items={parseMedia(section.media)} locale={locale} />;
+// Contenu propre au type, puis les blocs titrés communs à toutes les sections. Quand il y a des blocs,
+// les photos de la section passent après eux : les infos (tarifs, horaires) restent en haut de page.
+export async function SectionContent(props: Props & { placeNames?: Record<string, string> }) {
+  const { section, property, locale, placeNames = {} } = props;
+  const blocks = sectionBlocks(section);
+  // Seuls ces types affichent leurs photos par la variable « photos » de SectionMain ; les autres les gèrent eux-mêmes.
+  const photosLast = ["house", "practical", "commitments"].includes(section.type) && visibleBlocks(blocks, locale).length > 0;
+  return (
+    <div className="flex flex-col gap-6">
+      <SectionMain {...props} photosLast={photosLast} />
+      <SectionBlocks blocks={blocks} locale={locale} slug={property.slug} placeNames={placeNames} />
+      {photosLast && <Photos items={parseMedia(section.media)} locale={locale} />}
+    </div>
+  );
+}
+
+async function SectionMain({ section, property, locale, nearby = [], photosLast = false }: Props & { photosLast?: boolean }) {
+  const photos = photosLast ? null : <Photos items={parseMedia(section.media)} locale={locale} />;
 
   switch (section.type) {
     case "arrival":
@@ -109,7 +127,7 @@ async function HouseContent({ section, locale, photos }: Omit<Props, "property">
       {breakfast && (
         <dl className={card}>
           <dt className={label}>{t("breakfast")}</dt>
-          <dd lang={breakfast.lang} className="text-lg font-semibold whitespace-pre-line">
+          <dd lang={breakfast.lang} className={`whitespace-pre-line ${breakfast.text.length > 60 ? "" : "text-lg font-semibold"}`}>
             {breakfast.text}
           </dd>
         </dl>
@@ -148,7 +166,7 @@ async function ArrivalContent({ section, property, locale }: Props) {
         {reception && (
           <div className={card}>
             <dt className={label}>{t("reception")}</dt>
-            <dd lang={reception.lang} className="text-lg font-semibold whitespace-pre-line">
+            <dd lang={reception.lang} className={`whitespace-pre-line ${reception.text.length > 60 ? "" : "text-lg font-semibold"}`}>
               {reception.text}
             </dd>
           </div>
@@ -187,6 +205,7 @@ async function ArrivalContent({ section, property, locale }: Props) {
 async function WifiContent({ section, property, locale }: Props) {
   const t = await getTranslations("Wifi");
   const d = parseSectionData("wifi", section.data);
+  const login = localizedWithLang(d, "login", locale);
 
   if (d.no_wifi) {
     return (
@@ -208,6 +227,14 @@ async function WifiContent({ section, property, locale }: Props) {
           <div className={card}>
             <dt className={label}>{t("password")}</dt>
             <dd className="font-mono text-lg font-semibold break-all select-all">{d.password}</dd>
+          </div>
+        )}
+        {login && (
+          <div className={card}>
+            <dt className={label}>{t("login")}</dt>
+            <dd lang={login.lang} className="text-lg whitespace-pre-line">
+              {login.text}
+            </dd>
           </div>
         )}
       </dl>
@@ -239,6 +266,7 @@ async function DepartureContent({ section, locale }: Omit<Props, "property">) {
 // Numéros nationaux, identiques partout en France.
 const EMERGENCY_NUMBERS = [
   { number: "15", key: "samu", scheme: "tel" },
+  { number: "17", key: "police", scheme: "tel" },
   { number: "18", key: "firefighters", scheme: "tel" },
   { number: "112", key: "european", scheme: "tel" },
   { number: "114", key: "deaf", scheme: "sms" }, // le 114 se joint par SMS

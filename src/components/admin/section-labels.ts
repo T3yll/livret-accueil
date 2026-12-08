@@ -21,6 +21,7 @@ export const SECTION_LABELS: Record<SectionType, string> = {
   departure: "Départ",
   contacts: "Contacts utiles",
   practical: "Infos pratiques",
+  commitments: "Nos engagements",
   prepare: "Préparer mon séjour",
 };
 
@@ -40,5 +41,6 @@ export const SECTION_BODY_HINTS: Record<SectionType, string> = {
   departure: "Consignes : clés, poubelles, lave-vaisselle…",
   contacts: "Autres contacts utiles (médecin, voisin…). Le contact de l'hôte et les urgences s'affichent automatiquement.",
   practical: "Tri des déchets, commerces de base, horaires utiles.",
+  commitments: "Démarche responsable : eau, énergie, déchets, produits locaux, déplacements doux.",
   prepare: "Ce qu'il faut savoir pour faire sa valise.",
 };

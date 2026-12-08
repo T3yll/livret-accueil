@@ -1,3 +1,4 @@
+import { localized } from "@/lib/localized";
 import type { Locale } from "@/i18n/routing";
 import type { Guide } from "@/lib/guide";
 import { isSectionEmpty, type SectionType } from "@/lib/sections";
@@ -13,6 +14,18 @@ export function visibleSectionTypes(guide: Guide, locale: Locale): SectionType[]
     types.push(section.type);
   }
   return types;
+}
+
+// Titre personnalisé d'une section (sauf équipements, qui ont chacun le leur), sinon null.
+export function customSectionTitle(guide: Guide, type: SectionType, locale: Locale): string | null {
+  if (type === "equipment") return null;
+  const section = guide.sections.find((s) => s.type === type);
+  return section ? localized(section, "title", locale) : null;
+}
+
+// Noms des adresses du livret, pour les liens des blocs.
+export function placeNamesOf(guide: Guide): Record<string, string> {
+  return Object.fromEntries(guide.places.map((p) => [p.id, p.name]));
 }
 
 export function visibleSectionsOfType(guide: Guide, type: SectionType, locale: Locale): GuideSection[] {

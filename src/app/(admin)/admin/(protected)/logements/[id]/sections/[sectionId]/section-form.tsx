@@ -5,11 +5,21 @@ import { KEY_HANDOVER_LABELS, PROVIDED_LABELS, SECTION_BODY_HINTS } from "@/comp
 import { Button } from "@/components/ui/button";
 import { Field, Select, TextArea } from "@/components/ui/field";
 import { formKey, initialFormState, initialValue, type FormState } from "@/lib/forms";
-import { KEY_HANDOVER, parseMedia, parseMediaJson, parseSectionData, PROVIDED_ITEMS } from "@/lib/sections";
+import { KEY_HANDOVER, parseMedia, parseMediaJson, parseSectionData, sectionBlocks, PROVIDED_ITEMS } from "@/lib/sections";
 import type { Tables } from "@/types/database";
 import { saveSection } from "../actions";
 import { MediaListInput } from "@/components/admin/media-list-input";
 import { VoiceNoteFields } from "@/components/admin/voice-note-fields";
+import { BlocksEditor } from "@/components/admin/blocks-editor";
+import { blocksSchema } from "@/lib/blocks";
+
+function safeJson(value: string): unknown {
+  try {
+    return JSON.parse(value);
+  } catch {
+    return [];
+  }
+}
 
 const TEXT_HINT = "Une ligne vide sépare deux paragraphes ; « - » en début de ligne crée une liste.";
 
@@ -25,7 +35,7 @@ export function SectionForm({ propertyId, section }: { propertyId: string; secti
     title_en: section.title_en,
     body_fr: section.body_fr,
     body_en: section.body_en,
-    ...(parseSectionData(section.type, section.data) as Record<string, string | boolean | undefined>),
+    ...(parseSectionData(section.type, section.data) as unknown as Record<string, string | boolean | undefined>),
   };
   const v = (name: string) => {
     const value = stored[name];
@@ -39,6 +49,14 @@ export function SectionForm({ propertyId, section }: { propertyId: string; secti
           <legend className="sr-only">Nom de l&apos;équipement</legend>
           <Field label="Nom (FR)" name="title_fr" lang="fr" defaultValue={v("title_fr")} hint="Ex. Poêle à bois" required />
           <Field label="Name (EN)" name="title_en" lang="en" defaultValue={v("title_en")} hint="Ex. Wood stove" />
+        </fieldset>
+      )}
+
+      {section.type !== "equipment" && (
+        <fieldset className="grid gap-4 lg:grid-cols-2">
+          <legend className="mb-2 font-heading text-2xl">Titre (facultatif)</legend>
+          <Field label="Titre (FR)" name="title_fr" lang="fr" defaultValue={v("title_fr")} hint="Vide : titre habituel de la section" />
+          <Field label="Title (EN)" name="title_en" lang="en" defaultValue={v("title_en")} />
         </fieldset>
       )}
 
@@ -116,6 +134,10 @@ export function SectionForm({ propertyId, section }: { propertyId: string; secti
           <div className="grid gap-4 sm:grid-cols-2">
             <Field label="Nom du réseau" name="ssid" autoComplete="off" defaultValue={v("ssid")} />
             <Field label="Mot de passe" name="password" autoComplete="off" defaultValue={v("password")} />
+          </div>
+          <div className="grid gap-4 lg:grid-cols-2">
+            <TextArea label="Connexion (FR)" name="login_fr" lang="fr" rows={2} defaultValue={v("login_fr")} hint="Sans mot de passe : ex. « Saisissez votre nom et votre numéro de chambre sur la page de connexion. »" />
+            <TextArea label="How to connect (EN)" name="login_en" lang="en" rows={2} defaultValue={v("login_en")} />
           </div>
         </fieldset>
       )}
@@ -206,6 +228,11 @@ export function SectionForm({ propertyId, section }: { propertyId: string; secti
           }}
         />
       )}
+
+      <BlocksEditor
+        key={formKey(state)}
+        initial={state.values?.blocks ? blocksSchema.parse(safeJson(state.values.blocks)) : sectionBlocks(section)}
+      />
 
       <fieldset className="flex flex-col gap-4">
         <legend className="mb-2 font-heading text-2xl">Photos</legend>

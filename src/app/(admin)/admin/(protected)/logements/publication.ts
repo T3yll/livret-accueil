@@ -1,4 +1,4 @@
-import { parseSectionData } from "@/lib/sections";
+import { parseSectionData , type SectionData } from "@/lib/sections";
 import type { Tables } from "@/types/database";
 
 type PublicationFields = Pick<Tables<"properties">, "address" | "lat" | "lng" | "welcome_fr" | "welcome_en">;
@@ -15,12 +15,12 @@ export function missingForPublication(property: PublicationFields, sections: Sec
   const active = (type: SectionFields["type"]) => sections.find((s) => s.type === type && s.is_active);
 
   const arrival = active("arrival");
-  const a = arrival ? parseSectionData("arrival", arrival.data) : {};
+  const a: Partial<SectionData<"arrival">> = arrival ? parseSectionData("arrival", arrival.data) : {};
   if (!a.checkin_from) missing.push("heure d'arrivée");
   if (!a.key_handover) missing.push("remise des clés");
 
   const wifi = active("wifi");
-  const w = wifi ? parseSectionData("wifi", wifi.data) : {};
+  const w: Partial<SectionData<"wifi">> = wifi ? parseSectionData("wifi", wifi.data) : {};
   if (!w.no_wifi && !w.ssid) missing.push("Wi-Fi (ou « pas de Wi-Fi »)");
 
   return missing;

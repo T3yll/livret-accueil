@@ -19,6 +19,7 @@ export type Database = {
           created_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           user_id: string
@@ -37,13 +38,14 @@ export type Database = {
           body_fr: string | null
           created_at: string
           id: string
-          media: Json
+          media: NonNullable<Json>
           title_en: string | null
           title_fr: string
           transcript_en: string | null
           transcript_fr: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           audio_path_en?: string | null
           audio_path_fr?: string | null
@@ -51,7 +53,7 @@ export type Database = {
           body_fr?: string | null
           created_at?: string
           id?: string
-          media?: Json
+          media?: NonNullable<Json>
           title_en?: string | null
           title_fr: string
           transcript_en?: string | null
@@ -65,7 +67,7 @@ export type Database = {
           body_fr?: string | null
           created_at?: string
           id?: string
-          media?: Json
+          media?: NonNullable<Json>
           title_en?: string | null
           title_fr?: string
           transcript_en?: string | null
@@ -81,10 +83,10 @@ export type Database = {
           body_en: string | null
           body_fr: string | null
           created_at: string
-          data: Json
+          data: NonNullable<Json>
           id: string
           is_active: boolean
-          media: Json
+          media: NonNullable<Json>
           position: number
           property_id: string
           title_en: string | null
@@ -94,16 +96,17 @@ export type Database = {
           type: Database["public"]["Enums"]["section_type"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           audio_path_en?: string | null
           audio_path_fr?: string | null
           body_en?: string | null
           body_fr?: string | null
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           id?: string
           is_active?: boolean
-          media?: Json
+          media?: NonNullable<Json>
           position?: number
           property_id: string
           title_en?: string | null
@@ -119,10 +122,10 @@ export type Database = {
           body_en?: string | null
           body_fr?: string | null
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           id?: string
           is_active?: boolean
-          media?: Json
+          media?: NonNullable<Json>
           position?: number
           property_id?: string
           title_en?: string | null
@@ -154,6 +157,7 @@ export type Database = {
           phone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           contact_name?: string | null
           created_at?: string
@@ -184,6 +188,7 @@ export type Database = {
           key: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           description?: string | null
           key: string
@@ -205,6 +210,7 @@ export type Database = {
           reason_fr: string | null
           starts_on: string
         }
+        ComputedFields: never
         Insert: {
           ends_on: string
           id?: string
@@ -250,6 +256,7 @@ export type Database = {
           start_time: string | null
           starts_on: string
         }
+        ComputedFields: never
         Insert: {
           booking_url?: string | null
           created_at?: string
@@ -297,6 +304,7 @@ export type Database = {
           place_id: string
           weekday: number
         }
+        ComputedFields: never
         Insert: {
           closes_at: string
           id?: string
@@ -365,6 +373,7 @@ export type Database = {
           updated_at: string
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           archived_at?: string | null
@@ -471,6 +480,7 @@ export type Database = {
           welcome_video_path_en: string | null
           welcome_video_path_fr: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           city?: string | null
@@ -543,6 +553,7 @@ export type Database = {
           property_id: string
           starts_on: string | null
         }
+        ComputedFields: never
         Insert: {
           ends_on?: string | null
           is_active?: boolean
@@ -584,6 +595,7 @@ export type Database = {
           position: number
           property_id: string
         }
+        ComputedFields: never
         Insert: {
           comment_en?: string | null
           comment_fr?: string | null
@@ -652,6 +664,7 @@ export type Database = {
           updated_at: string | null
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           archived_at?: string | null
@@ -703,7 +716,7 @@ export type Database = {
     }
     Functions: {
       get_guide: { Args: { p_slug: string }; Returns: Json }
-      is_admin: { Args: never; Returns: boolean }
+      is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       module_is_active: {
         Args: { p_key: string; p_property_id: string }
         Returns: boolean
@@ -739,6 +752,7 @@ export type Database = {
         | "contacts"
         | "practical"
         | "prepare"
+        | "commitments"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -896,6 +910,7 @@ export const Constants = {
         "contacts",
         "practical",
         "prepare",
+        "commitments",
       ],
     },
   },

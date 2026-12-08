@@ -88,7 +88,7 @@ describe("Préparer mon séjour", () => {
 describe("parseSectionData", () => {
   it("ignore les champs mal formés sans casser le reste", () => {
     const d = parseSectionData("arrival", { checkin_from: "25:00", key_handover: "drone", access_code: "1234" });
-    expect(d).toEqual({ checkin_from: undefined, key_handover: undefined, access_code: "1234" });
+    expect(d).toEqual({ checkin_from: undefined, key_handover: undefined, access_code: "1234", blocks: [] });
   });
 
   it("refuse une vidéo en http (non chiffré)", () => {
@@ -97,7 +97,7 @@ describe("parseSectionData", () => {
   });
 
   it("résiste à des données nulles", () => {
-    expect(parseSectionData("wifi", null)).toEqual({});
+    expect(parseSectionData("wifi", null)).toEqual({ blocks: [] });
   });
 });
 
