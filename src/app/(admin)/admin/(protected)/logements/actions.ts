@@ -33,6 +33,11 @@ const propertySchema = z.object({
   cover_photo_alt_en: optionalText,
   welcome_video_path_fr: optionalText,
   welcome_video_path_en: optionalText,
+  // Case à cocher : le navigateur n'envoie le champ que si elle est cochée.
+  curator_intro: z
+    .string()
+    .optional()
+    .transform((v) => v === "on"),
   welcome_transcript_fr: optionalText,
   welcome_transcript_en: optionalText,
 });

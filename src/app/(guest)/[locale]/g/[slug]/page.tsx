@@ -133,6 +133,7 @@ export default async function GuidePage({ params }: PageProps<"/[locale]/g/[slug
           places={places.filter((p) => p.is_favorite)}
           locale={locale}
           hasVideo={Boolean(property.welcome_video_path_fr || property.welcome_video_path_en)}
+          intro={property.curator_intro}
         />
 
         {/* Les expériences datées, seulement quand le voyageur a donné ses dates (rien sinon). */}

@@ -10,6 +10,7 @@ import { localizedWithLang } from "@/lib/localized";
 import type { PlaceWithDistance } from "@/lib/places-view";
 import { CATEGORY_ICONS } from "./place-icons";
 import { WelcomeReopen } from "./welcome-reopen";
+import { CuratorAvatar } from "./curator-avatar";
 
 // Les coups de cœur, dès l'accueil du livret : grandes cartes à faire défiler, signées par
 // quelqu'un du coin. C'est la valeur du livret face aux outils génériques.
@@ -18,11 +19,13 @@ export async function FavoritesCarousel({
   places,
   locale,
   hasVideo,
+  intro,
 }: {
   slug: string;
   places: PlaceWithDistance[];
   locale: Locale;
   hasVideo: boolean;
+  intro: boolean; // présentation du curateur active : le portrait la rouvre
 }) {
   if (places.length === 0) return null;
   const [t, tPlaces] = await Promise.all([getTranslations("Favorites"), getTranslations("Places")]);
@@ -30,7 +33,7 @@ export async function FavoritesCarousel({
   return (
     <section aria-labelledby="favorites-title" className="flex flex-col gap-4">
       <div className="flex items-center gap-3">
-        <WelcomeReopen size={48} hasVideo={hasVideo} />
+        {intro ? <WelcomeReopen size={48} hasVideo={hasVideo} /> : <CuratorAvatar size={48} />}
         <div className="flex flex-col">
           <h2 id="favorites-title" className="text-[28px] leading-tight">
             {t("title", { name: curator.name })}

@@ -462,6 +462,7 @@ export type Database = {
           cover_photo_alt_fr: string | null
           cover_photo_path: string | null
           created_at: string
+          curator_intro: boolean
           host_id: string
           id: string
           kind: Database["public"]["Enums"]["property_kind"]
@@ -490,6 +491,7 @@ export type Database = {
           cover_photo_alt_fr?: string | null
           cover_photo_path?: string | null
           created_at?: string
+          curator_intro?: boolean
           host_id: string
           id?: string
           kind?: Database["public"]["Enums"]["property_kind"]
@@ -517,6 +519,7 @@ export type Database = {
           cover_photo_alt_fr?: string | null
           cover_photo_path?: string | null
           created_at?: string
+          curator_intro?: boolean
           host_id?: string
           id?: string
           kind?: Database["public"]["Enums"]["property_kind"]

@@ -336,6 +336,10 @@ précédente (ordre imposé par Supabase), pas à la date réelle.
   cas d'urgence), puis urgences, santé à proximité, et enfin les blocs repliés (téléphone de la chambre, indicatifs).
 - **Adresses** : le code postal et la commune ne sont plus répétés dans la rue (53 adresses corrigées en base ;
   l'import sépare désormais la rue, `splitAddress`, et géocode avec l'adresse complète).
+- **Présentation de Rémi désactivable par logement** (migration `20261209000100`, `properties.curator_intro`,
+  case dans la fiche du logement ; option `curator_intro` du script). Désactivée : la fenêtre d'accueil ne demande
+  que les dates (et ne s'ouvre pas si elles sont déjà connues), le portrait des coups de cœur n'est plus cliquable.
+  **Désactivée pour l'Hostellerie du Causse** (pas de vidéo pour l'instant ; le gérant la tournera aux beaux jours).
 
 ## Prochaine étape
 

@@ -27,6 +27,7 @@ export type Guide = {
     welcome_transcript_fr: string | null;
     welcome_transcript_en: string | null;
     kind: Enums<"property_kind">;
+    curator_intro: boolean;
     status: Enums<"property_status">;
     updated_at: string;
   };

@@ -65,6 +65,7 @@ const specSchema = z.object({
   property: z.object({
     name: z.string().min(1),
     kind: z.enum(Constants.public.Enums.property_kind),
+    curator_intro: z.boolean().optional(), // false : pas de « Bonjour, je suis Rémi » à l'ouverture
     address: text,
     postal_code: text,
     city: text,

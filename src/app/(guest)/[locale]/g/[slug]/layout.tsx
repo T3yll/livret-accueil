@@ -58,6 +58,7 @@ export default async function GuideLayout({ children, params }: LayoutProps<"/[l
       {guide && (
         <WelcomeIntro
           slug={slug}
+          intro={guide.property.curator_intro}
           video={video ? { src: mediaUrl(video.text), lang: video.lang } : null}
           // Le texte dans la langue de la vidéo (une vidéo française en repli garde son texte français).
           transcript={video ? localized(guide.property, "welcome_transcript", video.lang as Locale) : null}

@@ -32,6 +32,8 @@ export function openWelcome() {
 
 type Props = {
   slug: string;
+  // false : pas de présentation (« Bonjour, je suis Rémi. », vidéo) ; la fenêtre ne demande que les dates.
+  intro: boolean;
   video: { src: string; lang: string } | null;
   transcript: string | null;
 };
@@ -40,6 +42,7 @@ type Props = {
 // Pas de choix de langue : le livret s'ouvre déjà dans celle du téléphone (en-tête Accept-Language,
 // lu par le proxy), et le bouton FR/EN reste en haut de page.
 export function WelcomeIntro({ slug, ...content }: Props) {
+  const { stay } = useStay(slug);
   const seen = useSyncExternalStore(
     subscribeSeen,
     () => readSeen(slug),
@@ -54,6 +57,8 @@ export function WelcomeIntro({ slug, ...content }: Props) {
   }, []);
 
   if (seen && !reopened) return null;
+  // Sans présentation, la fenêtre ne sert qu'à demander les dates : inutile si elles sont déjà connues.
+  if (!content.intro && stay && !reopened) return null;
 
   const close = () => {
     try {
@@ -70,6 +75,7 @@ export function WelcomeIntro({ slug, ...content }: Props) {
 
 function WelcomeDialog({
   slug,
+  intro,
   video,
   transcript,
   onClose,
@@ -77,7 +83,7 @@ function WelcomeDialog({
   const t = useTranslations("Welcome");
   const dialog = useRef<HTMLDialogElement>(null);
   const { stay, save } = useStay(slug);
-  const [step, setStep] = useState<"hello" | "dates">("hello");
+  const [step, setStep] = useState<"hello" | "dates">(intro ? "hello" : "dates");
   const online = useOnline();
   const showVideo = video !== null && online;
 

@@ -1,5 +1,6 @@
 "use client";
 
+import { curator } from "@/config/brand";
 import { useActionState } from "react";
 import { Button } from "@/components/ui/button";
 import { Field, Select, TextArea } from "@/components/ui/field";
@@ -100,6 +101,20 @@ export function PropertyForm({ property, hosts, defaultHostId }: Props) {
           <TextArea label="Français" name="welcome_fr" lang="fr" rows={5} defaultValue={initialValue(state, "welcome_fr", property?.welcome_fr)} />
           <TextArea label="English" name="welcome_en" lang="en" rows={5} defaultValue={initialValue(state, "welcome_en", property?.welcome_en)} />
         </div>
+        <label className="flex min-h-11 max-w-2xl items-start gap-3">
+          <input
+            type="checkbox"
+            name="curator_intro"
+            defaultChecked={state.values ? state.values.curator_intro === "on" : (property?.curator_intro ?? true)}
+            className="mt-1 size-5 shrink-0 accent-primary"
+          />
+          <span>
+            Présentation de {curator.name} à l&apos;ouverture du livret (« Bonjour, je suis {curator.name}. » et sa vidéo)
+            <span className="block text-sm text-muted">
+              Décochée : la fenêtre d&apos;accueil demande seulement les dates du séjour.
+            </span>
+          </span>
+        </label>
       </fieldset>
 
       {property && (

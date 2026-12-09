@@ -10,6 +10,7 @@
   "property": {
     "name": "Hostellerie du Causse",
     "kind": "hotel",
+    "curator_intro": false,
     "address": "Route de Cahors",
     "postal_code": "46500",
     "city": "Gramat",
