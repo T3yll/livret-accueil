@@ -15,7 +15,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { createClient } from "@supabase/supabase-js";
 import { parisDay } from "../src/lib/opening-hours";
-import { distanceKm, parseCsv, parsePlaceRow, placeKey, PRECISE_RANK, type ImportedPlace } from "../src/lib/place-import";
+import { distanceKm, fullAddress, parseCsv, parsePlaceRow, placeKey, PRECISE_RANK, type ImportedPlace } from "../src/lib/place-import";
 import type { Database } from "../src/types/database";
 
 // ---------- Arguments et connexion ----------
@@ -102,11 +102,11 @@ async function geocode(place: ImportedPlace): Promise<{ hit: Hit; how: "nom" | "
   // Une adresse réduite au code postal et à la commune ne dit rien de plus que le centre.
   const street = place.address?.replace(/\b\d{5}\b/, "").replace(place.city, "").replace(/[\s,]+/g, "");
   if (place.address && street) {
-    const fromBan = await ban(place.address, place.postal_code);
+    const fromBan = await ban(fullAddress(place), place.postal_code);
     if (fromBan && near(fromBan) && fromBan.type !== "municipality") {
       return { hit: fromBan, how: fromBan.type === "street" ? "rue" : "adresse" };
     }
-    const byAddress = await nominatim({ q: place.address });
+    const byAddress = await nominatim({ q: fullAddress(place) });
     if (near(byAddress) && byAddress!.rank >= PRECISE_RANK) return { hit: byAddress!, how: "adresse" };
   }
   return center ? { hit: center, how: "commune" } : null;

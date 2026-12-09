@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseClosures, parseCsv, parseHours, parsePlaceRow, placeKey } from "./place-import";
+import { fullAddress, parseClosures, parseCsv, parseHours, parsePlaceRow, placeKey, splitAddress } from "./place-import";
 
 describe("parseHours", () => {
   it("lit plusieurs plages par jour et ignore les jours fermés", () => {
@@ -102,5 +102,24 @@ describe("placeKey", () => {
     expect(placeKey("Moulin du Saut", "Gramat")).toBe(placeKey("moulin  du  saut", "GRAMAT"));
     expect(placeKey("Cité religieuse", "Rocamadour")).toBe(placeKey("Cite religieuse", "Rocamadour"));
     expect(placeKey("A", "Gramat")).not.toBe(placeKey("A", "Padirac"));
+  });
+});
+
+describe("splitAddress", () => {
+  it("sépare la rue du code postal et de la commune, affichés à part sur la fiche", () => {
+    expect(splitAddress("Place de la Halle, 46500 Gramat")).toEqual({ address: "Place de la Halle", postal_code: "46500" });
+    expect(splitAddress("Zone artisanale du Périé, route de Figeac, 46500 Gramat")).toEqual({
+      address: "Zone artisanale du Périé, route de Figeac",
+      postal_code: "46500",
+    });
+  });
+
+  it("une adresse réduite au code postal et à la commune devient vide", () => {
+    expect(splitAddress("46500 Gramat")).toEqual({ address: null, postal_code: "46500" });
+  });
+
+  it("recompose l'adresse complète pour le géocodage", () => {
+    expect(fullAddress({ address: "Les Alix", postal_code: "46500", city: "Rocamadour" })).toBe("Les Alix, 46500 Rocamadour");
+    expect(fullAddress({ address: null, postal_code: "46500", city: "Gramat" })).toBe("46500 Gramat");
   });
 });

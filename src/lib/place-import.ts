@@ -169,6 +169,23 @@ function coordinate(v: string | undefined, min: number, max: number, column: str
   return n;
 }
 
+// « Place de la Halle, 46500 Gramat » → rue « Place de la Halle » et code postal « 46500 ». Le livret affiche
+// déjà « code postal commune » après la rue : les garder dans l'adresse les ferait apparaître deux fois.
+export function splitAddress(raw: string | null): { address: string | null; postal_code: string | null } {
+  if (!raw) return { address: null, postal_code: null };
+  const postal_code = raw.match(/\b\d{5}\b/)?.[0] ?? null;
+  const address = raw
+    .replace(/,?\s*\b\d{5}\b.*$/, "")
+    .replace(/[\s,]+$/, "")
+    .trim();
+  return { address: address || null, postal_code };
+}
+
+// Adresse complète, pour le géocodage : « Place de la Halle, 46500 Gramat ».
+export function fullAddress(place: { address: string | null; postal_code: string | null; city: string | null }): string {
+  return [place.address, [place.postal_code, place.city].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+}
+
 // Une ligne du CSV → adresse prête à importer. Lève une erreur lisible si la ligne est inutilisable.
 export function parsePlaceRow(values: Record<string, string>): ImportedPlace {
   const warnings: string[] = [];
@@ -217,12 +234,12 @@ export function parsePlaceRow(values: Record<string, string>): ImportedPlace {
   }
   if (hours && mode !== "schedule") warnings.push(`horaires ignorés : opening_mode vaut « ${mode} »`);
 
-  const address = orNull(values.address);
+  const { address, postal_code } = splitAddress(orNull(values.address));
   return {
     name,
     category,
     city,
-    postal_code: address?.match(/\b\d{5}\b/)?.[0] ?? null,
+    postal_code,
     address,
     lat,
     lng,

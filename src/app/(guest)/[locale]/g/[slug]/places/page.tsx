@@ -36,7 +36,7 @@ export default async function PlacesPage({ params, searchParams }: Props) {
       className="places-page mx-auto flex min-h-dvh max-w-[640px] flex-col gap-6 px-4 pt-2 pb-12"
     >
       <div className="hide-when-map flex flex-col gap-6">
-        <GuideHeader slug={slug} />
+        <GuideHeader slug={slug} from="places" />
         {guide.property.status === "draft" && <DraftNotice label={tGuide("draftNotice")} />}
         <div className="flex flex-col gap-2">
           <div aria-hidden className="h-px w-12 bg-accent" />

@@ -22,7 +22,7 @@ import {
 import { getTranslations } from "next-intl/server";
 import { kindKey } from "@/lib/property-kind";
 import { SectionBlocks } from "./section-blocks";
-import { visibleBlocks } from "@/lib/blocks";
+import { visibleBlocks, visibleRows, type Block } from "@/lib/blocks";
 import type { Locale } from "@/i18n/routing";
 import type { Guide } from "@/lib/guide";
 import { formatDistance } from "@/lib/distance";
@@ -47,29 +47,34 @@ type Props = {
 const card = "flex flex-col gap-1 rounded-2xl bg-surface p-4";
 const label = "text-sm text-muted";
 
-function Body({ section, locale }: { section: GuideSection; locale: Locale }) {
+// Texte libre de la section ; dans une carte quand la section est présentée en blocs, pour un ensemble homogène.
+function Body({ section, locale, asCard = false }: { section: GuideSection; locale: Locale; asCard?: boolean }) {
   const body = localizedWithLang(section, "body", locale);
-  return body ? <RichText text={body.text} lang={body.lang} /> : null;
+  if (!body) return null;
+  const text = <RichText text={body.text} lang={body.lang} />;
+  return asCard ? <div className="rounded-2xl bg-surface p-4">{text}</div> : text;
 }
 
-// Contenu propre au type, puis les blocs titrés communs à toutes les sections. Quand il y a des blocs,
-// les photos de la section passent après eux : les infos (tarifs, horaires) restent en haut de page.
+// Contenu propre au type, puis les blocs titrés communs à toutes les sections. Quand il y a des blocs, la
+// section est présentée en cartes (texte compris) et ses photos passent après : les infos restent en haut.
 export async function SectionContent(props: Props & { placeNames?: Record<string, string> }) {
   const { section, property, locale, placeNames = {} } = props;
   const blocks = sectionBlocks(section);
   // Seuls ces types affichent leurs photos par la variable « photos » de SectionMain ; les autres les gèrent eux-mêmes.
-  const photosLast = ["house", "practical", "commitments"].includes(section.type) && visibleBlocks(blocks, locale).length > 0;
+  const asCards = ["house", "practical", "commitments"].includes(section.type) && visibleBlocks(blocks, locale).length > 0;
   return (
     <div className="flex flex-col gap-6">
-      <SectionMain {...props} photosLast={photosLast} />
-      <SectionBlocks blocks={blocks} locale={locale} slug={property.slug} placeNames={placeNames} />
-      {photosLast && <Photos items={parseMedia(section.media)} locale={locale} />}
+      <SectionMain {...props} asCards={asCards} />
+      {section.type !== "contacts" && (
+        <SectionBlocks blocks={blocks} locale={locale} slug={property.slug} placeNames={placeNames} />
+      )}
+      {asCards && <Photos items={parseMedia(section.media)} locale={locale} />}
     </div>
   );
 }
 
-async function SectionMain({ section, property, locale, nearby = [], photosLast = false }: Props & { photosLast?: boolean }) {
-  const photos = photosLast ? null : <Photos items={parseMedia(section.media)} locale={locale} />;
+async function SectionMain({ section, property, locale, nearby = [], asCards = false }: Props & { asCards?: boolean }) {
+  const photos = asCards ? null : <Photos items={parseMedia(section.media)} locale={locale} />;
 
   switch (section.type) {
     case "arrival":
@@ -81,7 +86,7 @@ async function SectionMain({ section, property, locale, nearby = [], photosLast 
     case "contacts":
       return <ContactsContent section={section} property={property} locale={locale} nearby={nearby} />;
     case "house":
-      return <HouseContent section={section} locale={locale} photos={photos} />;
+      return <HouseContent section={section} locale={locale} slug={property.slug} photos={photos} asCards={asCards} />;
     case "prepare":
       return <PrepareContent section={section} property={property} locale={locale} />;
     case "equipment": {
@@ -112,27 +117,33 @@ async function SectionMain({ section, property, locale, nearby = [], photosLast 
     default:
       return (
         <div className="flex flex-col gap-4">
-          <Body section={section} locale={locale} />
+          <Body section={section} locale={locale} asCard={asCards} />
           {photos}
         </div>
       );
   }
 }
 
-async function HouseContent({ section, locale, photos }: Omit<Props, "property"> & { photos: React.ReactNode }) {
+async function HouseContent({
+  section,
+  locale,
+  slug,
+  photos,
+  asCards,
+}: Omit<Props, "property"> & { slug: string; photos: React.ReactNode; asCards: boolean }) {
   const t = await getTranslations("House");
   const breakfast = localizedWithLang(parseSectionData("house", section.data), "breakfast", locale);
+  // Petit-déjeuner : présenté comme les autres blocs (icône, titre, texte).
+  const breakfastBlock = breakfast && {
+    title_fr: t("breakfast"),
+    title_en: t("breakfast"),
+    icon: "coffee" as const,
+    [`body_${breakfast.lang}`]: breakfast.text,
+  };
   return (
     <div className="flex flex-col gap-4">
-      {breakfast && (
-        <dl className={card}>
-          <dt className={label}>{t("breakfast")}</dt>
-          <dd lang={breakfast.lang} className={`whitespace-pre-line ${breakfast.text.length > 60 ? "" : "text-lg font-semibold"}`}>
-            {breakfast.text}
-          </dd>
-        </dl>
-      )}
-      <Body section={section} locale={locale} />
+      <Body section={section} locale={locale} asCard={asCards || Boolean(breakfast)} />
+      {breakfastBlock && <SectionBlocks blocks={[breakfastBlock]} locale={locale} slug={slug} placeNames={{}} />}
       {photos}
     </div>
   );
@@ -279,10 +290,17 @@ const pill =
 const linkRow =
   "flex min-h-12 items-center gap-3 rounded-xl bg-surface px-4 py-2 hover:bg-stone focus-visible:outline-2 focus-visible:outline-primary";
 
+// Contacts, du plus utile au plus rare : l'hôte (et ses autres numéros), les urgences, la santé à proximité,
+// puis les blocs repliés (téléphone de la chambre, indicatifs…).
 async function ContactsContent({ section, property, locale, nearby = [] }: Props) {
   const [t, tPlaces] = await Promise.all([getTranslations("Contacts"), getTranslations("Places")]);
-  const hasHost = property.contact_phone || property.contact_email;
   const tGuideDirections = (await getTranslations("Guide"))("directions");
+  const blocks = visibleBlocks(sectionBlocks(section), locale);
+  // Un bloc fait seulement de numéros (ex. « Direction, en cas d'urgence ») se range avec le contact de l'hôte.
+  const isCallList = (b: Block) => !b.collapsible && !localized(b, "body", locale) && visibleRows(b, locale).every((r) => r.tel);
+  const callRows = blocks.filter(isCallList).flatMap((b) => visibleRows(b, locale));
+  const cards = blocks.filter((b) => !isCallList(b));
+  const hasHost = property.contact_phone || property.contact_email || callRows.length > 0;
 
   return (
     <div className="flex flex-col gap-6">
@@ -309,10 +327,43 @@ async function ContactsContent({ section, property, locale, nearby = [] }: Props
               </span>
             </a>
           )}
+          {callRows.map((row, i) => {
+            const rowLabel = localizedWithLang(row, "label", locale);
+            const value = localizedWithLang(row, "value", locale);
+            return (
+              <a key={i} href={`tel:${row.tel!.replace(/[\s.]/g, "")}`} className={linkRow}>
+                <Phone size={20} className="text-primary" aria-hidden />
+                <span>
+                  {rowLabel && (
+                    <span lang={rowLabel.lang} className="block text-sm text-muted">
+                      {rowLabel.text}
+                    </span>
+                  )}
+                  <span className="font-semibold">{value?.text ?? row.tel}</span>
+                </span>
+              </a>
+            );
+          })}
         </section>
       )}
 
       <Body section={section} locale={locale} />
+
+      <section aria-labelledby="emergency-title" className="flex flex-col gap-2">
+        <h2 id="emergency-title" className="text-2xl">
+          {t("emergencies")}
+        </h2>
+        <ul className="flex flex-col gap-2">
+          {EMERGENCY_NUMBERS.map(({ number, key, scheme }) => (
+            <li key={number}>
+              <a href={`${scheme}:${number}`} className={linkRow}>
+                <span className="w-14 shrink-0 text-2xl font-semibold text-primary">{number}</span>
+                <span>{t(key)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       {nearby.length > 0 && (
         <section aria-labelledby="nearby-title" className="flex flex-col gap-2">
@@ -351,21 +402,7 @@ async function ContactsContent({ section, property, locale, nearby = [] }: Props
         </section>
       )}
 
-      <section aria-labelledby="emergency-title" className="flex flex-col gap-2">
-        <h2 id="emergency-title" className="text-2xl">
-          {t("emergencies")}
-        </h2>
-        <ul className="flex flex-col gap-2">
-          {EMERGENCY_NUMBERS.map(({ number, key, scheme }) => (
-            <li key={number}>
-              <a href={`${scheme}:${number}`} className={linkRow}>
-                <span className="w-14 shrink-0 text-2xl font-semibold text-primary">{number}</span>
-                <span>{t(key)}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <SectionBlocks blocks={cards} locale={locale} slug={property.slug} placeNames={{}} />
     </div>
   );
 }

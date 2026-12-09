@@ -4,7 +4,7 @@ import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { kindKey } from "@/lib/property-kind";
 import { notFound } from "next/navigation";
-import { DraftNotice } from "@/components/guide/guide-header";
+import { DraftNotice, sectionAnchor } from "@/components/guide/guide-header";
 import { brand } from "@/config/brand";
 import { LanguageSwitcher } from "@/components/guide/language-switcher";
 import { Emblem } from "@/components/guide/emblem";
@@ -145,7 +145,7 @@ export default async function GuidePage({ params }: PageProps<"/[locale]/g/[slug
             </h2>
             <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-surface">
               {hasPlaces && (
-                <li>
+                <li id={sectionAnchor("places")} className="scroll-mt-4">
                   <Link
                     href={`${base}/places`}
                     className="flex min-h-14 items-center gap-3 px-4 py-2 hover:bg-stone focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary"
@@ -157,7 +157,7 @@ export default async function GuidePage({ params }: PageProps<"/[locale]/g/[slug
                 </li>
               )}
               {sections.map((type) => (
-                <li key={type}>
+                <li key={type} id={sectionAnchor(type)} className="scroll-mt-4">
                   <Link
                     href={`${base}/${type}`}
                     className="flex min-h-14 items-center gap-3 px-4 py-2 hover:bg-stone focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary"

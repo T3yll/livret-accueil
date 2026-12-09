@@ -328,6 +328,15 @@ précédente (ordre imposé par Supabase), pas à la date réelle.
   7 proposés (Le Lion d'Or, Cité religieuse, Rocher des Aigles, Delicatessens, Marché de Gourdon, Jardins de
   Marqueyssac, Aquarium du Périgord Noir), cochés hors script : à confirmer.
 
+### Retours de Rémi (9 déc.)
+
+- **Retour** depuis une page du livret ramène sur sa ligne du sommaire de l'accueil (ancres `livret-<page>`), plus en haut.
+- **L'hôtel** : présentation et petit-déjeuner en cartes, comme les autres blocs.
+- **Contacts utiles** réorganisés : l'hôte (appeler, e-mail, numéros des blocs « numéros seuls », ex. direction en
+  cas d'urgence), puis urgences, santé à proximité, et enfin les blocs repliés (téléphone de la chambre, indicatifs).
+- **Adresses** : le code postal et la commune ne sont plus répétés dans la rue (53 adresses corrigées en base ;
+  l'import sépare désormais la rue, `splitAddress`, et géocode avec l'adresse complète).
+
 ## Prochaine étape
 
 0. **Démo Gramat** : vérifications de l'étape 5 ; accès hébergeur (étape 4) non commencé, donc pas montré. Photo de couverture et coups de cœur à valider.

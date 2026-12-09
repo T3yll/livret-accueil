@@ -43,7 +43,7 @@ export default async function SectionPage({ params }: Props) {
 
   return (
     <main className="mx-auto flex min-h-dvh max-w-[640px] flex-col gap-6 px-4 pt-2 pb-12">
-      <GuideHeader slug={slug} />
+      <GuideHeader slug={slug} from={type} />
       {guide.property.status === "draft" && <DraftNotice label={tGuide("draftNotice")} />}
       <div className="flex items-center gap-3">
         <IconBadge icon={SECTION_ICONS[type]} size={22} />
